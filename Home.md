@@ -1,6 +1,6 @@
 # Getting the Mie Simulator application
 
-Download the application from [Downloads](/VirtualPhotonics/MieSimulatorGui/wiki/Downloads):
+### Download the application from [Downloads](/VirtualPhotonics/MieSimulatorGui/wiki/Downloads):
 * Once the zip file has been downloaded, extract or unzip contents
 * The download files that include MieSimulator_v1_05R2.exe executable. 
 * Double click and run the application.
