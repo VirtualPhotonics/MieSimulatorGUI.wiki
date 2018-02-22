@@ -1,0 +1,3 @@
+# Sample Infiles for Custom Selection
+
+Two sample files (Sample1.txt, Sample2.txt) in the “Samples” folder depict the data organization in a text data file. Each line in the data file should have four entries; radius, number density and, real part and imaginary part of the refractive index. Each entry should be separated by a comma (,), a semicolon (;) or a tab. If the data is not properly arranged, an error message may appear. 
