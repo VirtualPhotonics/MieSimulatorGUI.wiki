@@ -1,5 +1,5 @@
 # Running Mie Simulator GUI application
-Mie simulator has one input panel and five display panels. 
+Mie simulator GUI tool has one input panel and five display panels. 
 # {Figure}
 
 # 1.	Input Selection Panel
