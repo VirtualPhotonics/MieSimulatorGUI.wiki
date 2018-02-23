@@ -2,7 +2,7 @@
 * Download latest "MieSimulatorGUIxxx.appImage" and double click
 
 ### Developers:
-To install on Ubuntu 16.04 or later, bring up a terminal window and type:
+* To install on Ubuntu 16.04 or later, bring up a terminal window and type:
 ```
 sudo apt-get update
 sudo apt-get install gcc
