@@ -15,4 +15,4 @@ sudo apt-get install mesa-common-dev
 * In the next Window, click "Configure Project"
 * Select and Click Build->Run qmake and Build->Build All
 
-If you get any errors, check wheteher Qt and its debugger is working properly (Generate a sample Qt program and run).
+If you get any errors, check whether Qt and its debugger is working properly (Generate a sample Qt program and run).
