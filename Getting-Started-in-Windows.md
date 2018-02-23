@@ -1,3 +1,17 @@
-## Mie Simulator GUI Version 1.0.6 will be released soon.
-To download Version 1.0.5 click
-[Downloads](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Downloads)
+### Application Users:
+#### Install
+* Download latest "MieSimulatorGUIxxx.msi" Windows installer and double-click
+* Follow the instructions and install the application.
+* Click on the desktop shortcut or start menu shortcut to run the application
+#### Uninstall
+* Find the Mie Simulator GUI in the installed programs list (Control Panel -> Program and Features). Uninstall the application.
+
+### Developers:
+* Download latest source code and copy it to a folder of your choice.
+* Visit Qt downloads (https://www.qt.io/download) and look for MinGW and MinGW supported Qt version. (If you already have Microsoft Visual Studio, look for Visual studio supported Qt version).
+* Download and install Qt and minGW.
+* Run Qt Creator and open "MieSimulator.pro" file.
+* In the next Window, click "Configure Project"
+* Select and Click Build->Run qmake and Build->Build All
+
+If you get any errors, check wheteher Qt and its debugger is working properly (Generate a sample Qt program and run).
