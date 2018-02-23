@@ -4,6 +4,6 @@
 ### Mie Simulator GUI
 * [Downloads](/VirtualPhotonics/MieSimulatorGUI/wiki/Downloads)
 * [Latest Releases](/VirtualPhotonics/MieSimulatorGUI/wiki/Releases)
-* [Runing Application](/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Running-Application)
-* [Sample Infiles for Custom Selection](/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles-for-Custom-Selection)
+* [Installing and Getting Started](/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Installing-Getting-Started)
+* [Sample Infiles](/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles-for-Custom-Selection)
 
