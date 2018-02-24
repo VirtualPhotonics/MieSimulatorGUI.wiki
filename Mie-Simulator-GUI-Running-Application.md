@@ -1,6 +1,6 @@
 # Running Mie Simulator GUI application
 Mie simulator GUI tool has one input panel and five display panels. 
-# {Figure}
+![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-Panels.png)
 
 # 1.	Input Selection Panel
 In this panel, users must choose either Mono Disperse (spherical particles of uniform size) or Poly disperse (spherical particles of different size). 
