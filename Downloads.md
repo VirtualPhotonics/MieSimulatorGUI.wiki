@@ -1,7 +1,7 @@
 ## Mie Simulator GUI
 
 #### Current Version 1.0.5:
-[Mie-Simulator-GUI-1.0.5-for-Windows.zip](https://github.com/VirtualPhotonics/MieSimulatorGui/wiki/software/Mie-Simulator-GUI-1.0.5-for-Windows.zip)
+[Mie-Simulator-GUI-1.0.5-for-Windows.zip](https://github.com/VirtualPhotonics/MieSimulatorGui/wiki/software/Version_1.0.5/Mie-Simulator-GUI-1.0.5-for-Windows.zip)
 
 This is a beta release version (1.0.5) of Mie Simulator GUI application. Mie Simulator GUI tool is capable of calculating
 * Scattering coefficient
