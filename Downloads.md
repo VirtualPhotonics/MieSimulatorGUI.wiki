@@ -4,6 +4,7 @@
 * added a slot to enter the imaginary part of the complex refractive index.
 * added an item in the polydisperse drop down menu to load user defined data.
 * introduced a new tab to display the forward and backward scattering percentage.
+* optimized the code for faster simulations.
 
 **Windows Installer:** [MieSimulatorGUI1.0.6.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/software/Version_1.0.6/MieSimulatorGUI1.0.6.msi)
 
