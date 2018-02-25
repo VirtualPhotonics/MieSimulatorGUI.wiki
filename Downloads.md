@@ -1,7 +1,7 @@
 # Version 1.0.6
 
 ## Release Notes
-* added a slot to enter the imaginary part of the complex refractive index.
+* added a edit box to enter the imaginary part of the complex refractive index.
 * added an item in the polydisperse drop down menu to load user defined data.
 * introduced a new tab to display the forward and backward scattering percentage.
 * optimized the code for faster simulations.
