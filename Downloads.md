@@ -6,7 +6,7 @@
 * introduced a new tab to display the forward and backward scattering percentage.
 * optimized the code for faster simulations.
 
-**Windows Installer:** [MieSimulatorGUI1.0.6.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/software/Version_1.0.6/MieSimulatorGUI1.0.6.msi)
+**Windows Installer:** [MieSimulatorGUI1.0.6.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI1.0.6.msi)
 
 **Source Codes:** Visit [Releases](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases)
 
