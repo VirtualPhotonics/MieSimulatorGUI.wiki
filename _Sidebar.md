@@ -6,5 +6,5 @@
 * [Downloads](/VirtualPhotonics/MieSimulatorGUI/wiki/Downloads)
 * [Latest Releases](/VirtualPhotonics/MieSimulatorGUI/releases)
 * [Running Application](/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Running-Application)
-* [Sample Infiles](/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles-for-Custom-Selection)
+* [Sample Infiles](/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles)
 
