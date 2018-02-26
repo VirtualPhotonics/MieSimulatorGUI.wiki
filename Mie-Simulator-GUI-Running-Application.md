@@ -1,4 +1,4 @@
-This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about underlying Mie algorithm, you can find it in Bohren and Huffman's book (1983). Scott Prahl provides a short description of Mie basics [here](https://github.com/scottprahl/miepython/blob/master/doc/miepython_basics.ipynb)
+This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about Mie, Bohren and Huffman's "Absoption and Scattering of Light by Small Particles" (1983) is a good reference. Scott Prahl also provides a short description of [Mie basics](https://github.com/scottprahl/miepython/blob/master/doc/miepython_basics.ipynb) and [Mie algorithm](https://github.com/scottprahl/miepython/blob/master/doc/miepython_algorithm.ipynb) in his [miepython](https://github.com/scottprahl/miepython) work. 
 
 The Mie Simulator GUI tool has one input panel and five output panels. 
 
