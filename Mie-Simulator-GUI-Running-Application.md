@@ -4,7 +4,7 @@ The Mie Simulator GUI tool has one input panel and five output panels.
 
 ![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-Panels.png)
 
-## 1.	Input Selection Panel
+## Input Selection Panel
 First, users have to choose either Mono-Disperse (spherical particles of uniform size) or Polydisperse (spherical particles of different size) in this panel. 
 
 ### Parameters for Mono-Disperse Selection:
@@ -23,12 +23,10 @@ Polydisperse allows three distributions; “**Log Normal**”, “**Gaussian**�
 
 **Mean Diameter, Std. Deviation and Number of Spheres:**  Users can assign these parameters in Log Normal and Gaussian distribution selections. After setting parameters, users can click on "Show Distribution" button to check the number density distribution (number of spheres in a volume of 1mm3). In Log Normal and Gaussian setting, different spheres cannot have different refractive indexes.
 
-**Custom:** This distribution allows users to input specific spherical parameters. Here, users have the freedom to specify different refractive indexes for different spheres. More details about cutom infile format and samples are given [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles)
+**Custom:** This distribution allows users to input specific spherical parameters. Here, users have the freedom to specify different refractive indexes for different spheres. Details about cutom infile format and samples are given [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles)
 
 **Concentration/Volume Fraction, Refractive index and Wavelength**: These items have already been discussed in "Parameters for Mono Disperse Selection"
 
 ### Run Simulation, Display Data, and Save Data Buttons:
 Click on “Run Simulation” button to compute the results. Use “Display Data” button to display data in a text window or use “Save Data” button to save data. After running a simulation, if users want to introduce small changes, they can use the ±5Margin slider to increase or decrease the concentration or the volume fraction.
-
-
 
