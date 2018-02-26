@@ -6,9 +6,13 @@
 * introduced a new tab to display the forward and backward scattering percentage.
 * optimized the code for faster simulations.
 
-**Windows Installer:** [MieSimulatorGUI1.0.6.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI1.0.6.msi)
+**Windows Installer:** [MieSimulatorGUI_v1_06.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.msi)
 
-**Source Codes:** Visit [Releases](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases)
+**Linux AppImage:** [MieSimulatorGUI_v1_06.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.AppImage)
+
+**Linux Compressed Application Package:** [MieSimulatorGUI_v1_06.tar.xz](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.tar.xz)
+
+**Source Code:** Visit [Latest Releases](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases)
 
 # Version 1.0.5
 
@@ -19,5 +23,5 @@
 * selection of either 'Concentration' or 'Volume Fraction' for both distributions.
 * selection of small or large angular division (dθ)  in 'phase function' and 'g' calculation.
 
-**Applicaion package for Windows:** [Mie-Simulator-GUI-1.0.5-for-Windows.zip](https://github.com/VirtualPhotonics/MieSimulatorGui/wiki/software/Version_1.0.5/Mie-Simulator-GUI-1.0.5-for-Windows.zip)
+**Windows Applicaion Package:** [Mie-Simulator-GUI-1.0.5-for-Windows.zip](https://github.com/VirtualPhotonics/MieSimulatorGui/wiki/software/Version_1.0.5/Mie-Simulator-GUI-1.0.5-for-Windows.zip)
 
