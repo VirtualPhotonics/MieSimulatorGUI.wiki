@@ -1,4 +1,4 @@
-This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about Mie, Bohren and Huffman's "Absoption and Scattering of Light by Small Particles" (1983) is a good reference. Scott Prahl also provides a short description of [Mie basics](https://github.com/scottprahl/miepython/blob/master/doc/miepython_basics.ipynb) and [Mie algorithm](https://github.com/scottprahl/miepython/blob/master/doc/miepython_algorithm.ipynb) in his [miepython](https://github.com/scottprahl/miepython) work. 
+This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about Mie, Bohren and Huffman's "Absorption and Scattering of Light by Small Particles" (1983) is a good reference. Scott Prahl also provides a short description of [Mie basics](https://github.com/scottprahl/miepython/blob/master/doc/miepython_basics.ipynb) and [Mie algorithm](https://github.com/scottprahl/miepython/blob/master/doc/miepython_algorithm.ipynb) in his [miepython](https://github.com/scottprahl/miepython) work. 
 
 The Mie Simulator GUI tool has one input panel and five output panels. 
 
@@ -21,12 +21,29 @@ First, users have to choose either Mono-Disperse (spherical particles of uniform
 ### Parameters for Poly Disperse Selection:
 Polydisperse allows three distributions; “**Log Normal**”, “**Gaussian**” and “**Custom**”. 
 
-**Mean Diameter, Std. Deviation and Number of Spheres:**  Users can assign these parameters in Log Normal and Gaussian distribution selections. After setting parameters, users can click on "Show Distribution" button to check the number density distribution (number of spheres in a volume of 1mm3). In Log Normal and Gaussian setting, different spheres cannot have different refractive indexes.
+**Mean Diameter, Std. Deviation and Number of Spheres:**  Users can assign these parameters in LogNormal and Gaussian distribution selections. After setting parameters, users can click on "Show Distribution" button to check the number density distribution (number of spheres in a volume of 1mm3). In LogNormal and Gaussian setting, different spheres cannot have different refractive indexes.
 
-**Custom:** This distribution allows users to input specific spherical parameters. Here, users have the freedom to specify different refractive indexes for different spheres. Details about cutom infile format and samples are given [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles)
+**Custom:** This distribution allows users to input specific spherical parameters. Here, users have the freedom to specify different refractive indexes for different spheres. Details about custom infile format and samples are given [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles)
 
-**Concentration/Volume Fraction, Refractive index and Wavelength**: These items have already been discussed in "Parameters for Mono Disperse Selection"
+**Concentration/Volume Fraction, Refractive index and Wavelength**: These items have already been discussed in "Parameters for Mono-Disperse Selection"
 
 ### Run Simulation, Display Data, and Save Data Buttons:
 Click on “Run Simulation” button to compute the results. Use “Display Data” button to display data in a text window or use “Save Data” button to save data. After running a simulation, if users want to introduce small changes, they can use the ±5Margin slider to increase or decrease the concentration or the volume fraction.
 
+## Example
+This example shows a single wavelength simulation for mono-disperse spheres with a complex refractive index. The results from the Mie Simulator GUI show excellent agreement with the [Scott Prahl's Mie Scattering Calculator](https://omlc.org/calc/mie_calc.html). 
+
+#### Simulation parameters:
+_Sphere Diameter: 1.0microns<br>_
+_Refractive Index of Medium: 1.0<br>_
+_Real Refractive Index of Sphere: 1.5<br>_
+_Imaginary Refractive Index of Sphere: -0.5<br>_
+_Wavelength: 632.8nm<br>_
+_Number Density:1e8spheres/mm3<br>_
+_Number of Angles: 360 (dtheta = π/360 = 0.5˚)_
+
+![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-MieSimulator.png)
+
+Comparison:
+
+![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-DisplayData.png)
