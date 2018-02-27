@@ -8,6 +8,8 @@
 
 **Windows Installer:** [MieSimulatorGUI_v1_06.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.msi)
 
+**Windows Compressed Application Package:** [MieSimulatorGUI_v1_06.zip](https://github.com/VirtualPhotonics/MieSimulatorGui/wiki/software/Version_1.0.6/MieSimulatorGUI_v1_06.zip)
+
 **Linux AppImage:** [MieSimulatorGUI_v1_06.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.AppImage)
 
 **Linux Compressed Application Package:** [MieSimulatorGUI_v1_06.tar.xz](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.tar.xz)
@@ -23,5 +25,5 @@
 * selection of either 'Concentration' or 'Volume Fraction' for both distributions.
 * selection of small or large angular division (dθ)  in 'phase function' and 'g' calculation.
 
-**Windows Applicaion Package:** [MieSimulatorGUI_v1_05.zip](https://github.com/VirtualPhotonics/MieSimulatorGui/wiki/software/Version_1.0.5/MieSimulatorGUI_v1_05.zip)
+**Windows Compressed Application Package:** [MieSimulatorGUI_v1_05.zip](https://github.com/VirtualPhotonics/MieSimulatorGui/wiki/software/Version_1.0.5/MieSimulatorGUI_v1_05.zip)
 
