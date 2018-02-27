@@ -1,7 +1,7 @@
 ## Application Users:
 #### AppImage:
 * Download latest "MieSimulatorGUI_vX_XX.AppImage".
-* Double-click or type ```./MieSimulatorGUI_v1_06.AppImage &``` to excute.
+* Double-click or type ```./MieSimulatorGUI_v1_06.AppImage &``` to execute.
 
 #### Compressed Application Package:
 * Download latest "MieSimulatorGUI_vX_XX.tar.xz" and extract it to a folder of your choice.
