@@ -20,6 +20,6 @@ sudo apt-get install mesa-common-dev
 * Visit Qt downloads (https://www.qt.io/download), download and install Qt.
 * Run Qt Creator and open "MieSimulator.pro" file.
 * In the next Window, click "Configure Project"
-* Select and Click Build->Run qmake and Build->Build All
+* Select and Click "Build->Run qmake" and "Build->Build All", respectively.
 
 If you get any errors, check whether Qt and its debugger is working properly (Generate a sample Qt program and run).
