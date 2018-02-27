@@ -23,5 +23,5 @@
 * selection of either 'Concentration' or 'Volume Fraction' for both distributions.
 * selection of small or large angular division (dθ)  in 'phase function' and 'g' calculation.
 
-**Windows Applicaion Package:** [Mie-Simulator-GUI-1.0.5-for-Windows.zip](https://github.com/VirtualPhotonics/MieSimulatorGui/wiki/software/Version_1.0.5/Mie-Simulator-GUI-1.0.5-for-Windows.zip)
+**Windows Applicaion Package:** [MieSimulatorGUI_v1_05.zip](https://github.com/VirtualPhotonics/MieSimulatorGui/wiki/software/Version_1.0.5/MieSimulatorGUI_v1_05.zip)
 
