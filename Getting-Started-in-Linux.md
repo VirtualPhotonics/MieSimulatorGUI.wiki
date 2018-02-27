@@ -5,7 +5,7 @@
 
 #### Compressed Application Package:
 * Download latest "MieSimulatorGUI_vX_XX.tar.xz" and extract it to a folder of your choice.
-* Double-click on "AppRun" or type ```./AppRun &``` to excute.
+* Double-click on "AppRun" or type ```./AppRun &``` to execute.
 
 ## Developers:
 * To install on Ubuntu 16.04 or later, bring up a terminal window and type:
