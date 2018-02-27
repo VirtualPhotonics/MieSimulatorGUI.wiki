@@ -1,10 +1,15 @@
 ## Application Users:
-#### Windows Installer: Install
+#### Windows Installer: 
+##### Install
 * Download latest "MieSimulatorGUI_vX_XX.msi", Windows Installer and double-click
 * Follow the instructions and install the application.
 * Click on the desktop shortcut or the start menu shortcut to run the application
-#### Windows Installer: Uninstall
+##### Uninstall
 * Find the Mie Simulator GUI in the installed programs list (Control Panel -> Program and Features) and uninstall the application.
+
+#### Windows Compressed Application Package: 
+* Download latest "MieSimulatorGUI_vX_XX.zip" and extract it to a folder of your choice.
+* Double-click on "MieSimulatorGUI_vX_XX.exe" to execute.
 
 ## Developers:
 * Download latest source code and copy it to a folder of your choice.
