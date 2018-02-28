@@ -2,8 +2,9 @@
 
 ## Release Notes
 * introduced a new edit box to enter the imaginary part of the complex refractive index.
-* included an item in the polydisperse drop down menu to load user-defined data.
+* included an item in the polydisperse drop down menu to load user-defined data. This enables a user to load custom data file.
 * introduced a new tab to display the forward and backward scattering percentage.
+* increased the number of discrete spheres to 101.
 * optimized the code for faster simulations.
 
 **Windows Installer:** [MieSimulatorGUI_v1_06.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.msi)
