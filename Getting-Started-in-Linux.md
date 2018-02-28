@@ -8,8 +8,7 @@
 * Double-click on "AppRun" or type ```./AppRun &``` to execute.
 
 ## Developers:
-These instructions are for Ubuntu 16.04 or later. 
-* Visit Qt downloads (https://www.qt.io/download), download and install Qt.
+These instructions are for Ubuntu 16.04 or later users. If you have a different Linux install, you may have to use different syntax.
 * Bring up a terminal window and type: 
 ``` sudo apt-get update
 sudo apt-get install gcc
@@ -17,6 +16,7 @@ sudo apt-get install libl1-mesa-dev
 sudo apt-get install libgl1-mesa-dev
 sudo apt-get install mesa-common-dev
 ```
+* Visit Qt downloads (https://www.qt.io/download), download and install Qt.
 * Download latest source code and copy it to a folder of your choice.
 * Run Qt Creator and open "MieSimulator.pro" file.
 * In the next Window, click "Configure Project"
