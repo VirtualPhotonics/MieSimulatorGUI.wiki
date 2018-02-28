@@ -2,7 +2,7 @@
 
 ## Release Notes
 * introduced a new edit box to enter the imaginary part of the complex refractive index.
-* included an item in the polydisperse drop down menu to load user-defined data. This enables a user to load custom data file.
+* included an item in the polydisperse drop down menu to load user-defined data. This enables a user to load a custom data file.
 * introduced a new tab to display the forward and backward scattering percentage.
 * increased the number of discrete spheres to 101.
 * optimized the code for faster simulations.
