@@ -1,6 +1,6 @@
 This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about Mie, Bohren and Huffman's "Absorption and Scattering of Light by Small Particles" (1983) is a good reference. Scott Prahl also provides a short description of [Mie basics](https://github.com/scottprahl/miepython/blob/master/doc/miepython_basics.ipynb) and [Mie algorithm](https://github.com/scottprahl/miepython/blob/master/doc/miepython_algorithm.ipynb) in his [miepython](https://github.com/scottprahl/miepython) work. 
 
-The Mie Simulator GUI tool has one input panel and five output panels. 
+The Mie Simulator GUI tool has one input panel (input selection panel) and five output panels (µ<sub>s</sub>, µ<sub>s</sub>', number density, phase function and anisotropy panels) as shown below. 
 
 ![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-Panels.png)
 
