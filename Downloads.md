@@ -7,7 +7,7 @@
   * **Windows Compressed Application Package:** [MieSimulatorGUI_v1_06.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.zip)
   * **Linux AppImage:** [MieSimulatorGUI_v1_06.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.AppImage)
   * **Linux Compressed Application Package:** [MieSimulatorGUI_v1_06.tar.xz](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.tar.xz)
-* ### Source Code 
+* ### Source Codes 
   * **Visit** [Latest Releases](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases)
 
 ## Getting Started 
