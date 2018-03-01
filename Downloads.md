@@ -1,5 +1,19 @@
 # Version 1.0.6
 
+## Downloads
+* ### Installers 
+  * **Windows Installer:** [MieSimulatorGUI_v1_06.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.msi)
+* ### Stand-alone Packages
+  * **Windows Compressed Application Package:** [MieSimulatorGUI_v1_06.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.zip)
+  * **Linux AppImage:** [MieSimulatorGUI_v1_06.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.AppImage)
+  * **Linux Compressed Application Package:** [MieSimulatorGUI_v1_06.tar.xz](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.tar.xz)
+* ### Source Code 
+  * **Visit** [Latest Releases](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases)
+
+## Getting Started 
+* [Windows](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Windows)
+* [Linux](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Linux)
+
 ## Release Notes
 * introduced a new edit box to enter the imaginary part of the complex refractive index.
 * included an item in the polydisperse drop down menu to load user-defined data. This enables a user to load a custom data file.
@@ -7,17 +21,11 @@
 * increased the number of discrete spheres to 101.
 * optimized the code for faster simulations.
 
-**Windows Installer:** [MieSimulatorGUI_v1_06.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.msi)
-
-**Windows Compressed Application Package:** [MieSimulatorGUI_v1_06.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.zip)
-
-**Linux AppImage:** [MieSimulatorGUI_v1_06.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.AppImage)
-
-**Linux Compressed Application Package:** [MieSimulatorGUI_v1_06.tar.xz](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_06.tar.xz)
-
-**Source Code:** Visit [Latest Releases](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases)
-
 # Version 1.0.5
+
+## Downloads
+* ### Stand-alone Packages
+  * **Windows Compressed Application Package:** [MieSimulatorGUI_v1_05.zip](https://github.com/VirtualPhotonics/MieSimulatorGui/wiki/software/Version_1.0.5/MieSimulatorGUI_v1_05.zip)
 
 ## Release Notes
 * corrected scattering cross section plot in polydisperse distribution. 
@@ -25,6 +33,3 @@
 * a new button to 'Display Data' values.
 * selection of either 'Concentration' or 'Volume Fraction' for both distributions.
 * selection of small or large angular division (dθ)  in 'phase function' and 'g' calculation.
-
-**Windows Compressed Application Package:** [MieSimulatorGUI_v1_05.zip](https://github.com/VirtualPhotonics/MieSimulatorGui/wiki/software/Version_1.0.5/MieSimulatorGUI_v1_05.zip)
-
