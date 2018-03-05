@@ -5,7 +5,7 @@
   * **Windows Installer:** [MieSimulatorGUI_v1_07.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.7/MieSimulatorGUI_v1_07.msi)
 * ### Stand-alone Packages
   * **Windows Compressed Application Package:** [MieSimulatorGUI_v1_07.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.7/MieSimulatorGUI_v1_07.zip)
-  * **Linux AppImage:** [MieSimulatorGUI_v1_07.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_07.AppImage)
+  * **Linux AppImage:** [MieSimulatorGUI_v1_07.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.7/MieSimulatorGUI_v1_07.AppImage)
   * **Linux Compressed Application Package:** [MieSimulatorGUI_v1_07.tar.xz](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.7/MieSimulatorGUI_v1_07.tar.xz)
 * ### Source Codes 
   * **Visit** [Latest Releases](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases)
