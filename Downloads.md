@@ -17,7 +17,7 @@
 ## Release Notes
 * Corrected incorrect plotting of "Best Fit" plot. 
 * Corrected the sign of the imaginary part of the refractive index in "Display Data" and "Saved Data".
-* Added GitHub Documentation link to "Windows Start Menu" in Windows installation.
+* Added GitHub Documentation link to the "Windows Start Menu" in Windows installation.
 
 # Version 1.0.6
 
