@@ -1,3 +1,24 @@
+# Version 1.0.7
+
+## Downloads
+* ### Installers 
+  * **Windows Installer:** [MieSimulatorGUI_v1_07.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.7/MieSimulatorGUI_v1_07.msi)
+* ### Stand-alone Packages
+  * **Windows Compressed Application Package:** [MieSimulatorGUI_v1_07.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.7/MieSimulatorGUI_v1_07.zip)
+  * **Linux AppImage:** [MieSimulatorGUI_v1_07.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.6/MieSimulatorGUI_v1_07.AppImage)
+  * **Linux Compressed Application Package:** [MieSimulatorGUI_v1_07.tar.xz](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.7/MieSimulatorGUI_v1_07.tar.xz)
+* ### Source Codes 
+  * **Visit** [Latest Releases](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases)
+
+## Getting Started 
+* [Windows](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Windows)
+* [Linux](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Linux)
+
+## Release Notes
+* Corrected incorrect plotting of "Best Fit" plot. 
+* Corrected the sign of the imaginary part of the refractive index in "Display Data" and "Saved Data".
+* Added GitHub Documentation link to "Windows Start Menu" in Windows installation.
+
 # Version 1.0.6
 
 ## Downloads
