@@ -20,4 +20,4 @@
 * Select and Click "Build->Run qmake" and "Build->Build All", respectively.
 
 _Note:_<br>
-_If you get any errors, check whether Qt and its debugger is working properly (Generate a sample Qt program and run)._
+_- If you get any errors, check whether Qt and its debugger is working properly (Generate a sample Qt program and run)._
