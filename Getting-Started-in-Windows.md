@@ -19,4 +19,5 @@
 * In the next Window, click "Configure Project"
 * Select and Click "Build->Run qmake" and "Build->Build All", respectively.
 
-If you get any errors, check whether Qt and its debugger is working properly (Generate a sample Qt program and run).
+_Note:_<br>
+_If you get any errors, check whether Qt and its debugger is working properly (Generate a sample Qt program and run)._
