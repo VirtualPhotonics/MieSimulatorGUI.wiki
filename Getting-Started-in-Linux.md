@@ -22,5 +22,6 @@ sudo apt-get install mesa-common-dev
 * In the next Window, click "Configure Project"
 * Select and Click "Build->Run qmake" and "Build->Build All", respectively.
 
-1. _If you get lGL error, bring up a terminal window and type "sudo apt-get install libgl1-mesa-dev" to install "GL" library._
-2. _If you get other errors, check whether the Ubuntu version is upto date or Qt and its debugger is working properly (Generate a sample Qt program and run)._
+_Note_<br>
+_- If you get lGL error, bring up a terminal window and type "sudo apt-get install libgl1-mesa-dev" to install "GL" library._<br>
+_- If you get other errors, check whether the Ubuntu version is up-to date or Qt and its debugger is working properly (Generate a sample Qt program and run)._
