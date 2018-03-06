@@ -47,3 +47,5 @@ _Number of Angles: 360 (dtheta = π/360 = 0.5˚)_
 Comparison:
 
 ![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-DisplayData.png)
+
+Edited: March 6, 2018
