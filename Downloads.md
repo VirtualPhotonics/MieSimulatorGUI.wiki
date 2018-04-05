@@ -1,3 +1,23 @@
+
+# Version 1.0.8
+
+## Downloads
+* ### Installers 
+
+   * **Windows Installer:** [MieSimulatorGUI_v1_08.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.8/MieSimulatorGUI_v1_08.msi)
+* ### Stand-alone Packages
+   * **Windows Compressed Application Package:** [MieSimulatorGUI_v1_08.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.8/MieSimulatorGUI_v1_08.zip)
+   * **Linux AppImage:** [MieSimulatorGUI_v1_08.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.8/MieSimulatorGUI_v1_08.AppImage)
+   * **Linux Compressed Application Package:** [MieSimulatorGUI_v1_08.tar.xz](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.0.8/MieSimulatorGUI_v1_08.tar.xz)
+* ### Source Codes 
+  * **Visit** [Latest Releases](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases)
+## Getting Started 
+* [Windows](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Windows)
+* [Linux](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Linux)
+
+## Release Notes
+* The scattering coefficient (mus) and the reduced scattering coefficient (musp) values in v1.0.6 and v1.0.7 are off by a factor of 2 for real refractive index input. This version (v1.0.8) fixes the bug. All v1.0.6 and v1.0.7 users are advsied to download this version (v1.0.8).
+
 # Version 1.0.7
 
 ## Downloads
