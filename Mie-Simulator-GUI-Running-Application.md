@@ -48,4 +48,4 @@ Comparison:
 
 ![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-DisplayData.png)
 
-Edited: March 6, 2018
+Edited: April 5, 2018
