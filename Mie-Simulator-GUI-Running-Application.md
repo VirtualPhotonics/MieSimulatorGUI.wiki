@@ -1,4 +1,4 @@
-This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about Mie, Bohren and Huffman's "Absorption and Scattering of Light by Small Particles" (1983) is a good reference. Scott Prahl also provides a short description of [Mie basics](https://github.com/scottprahl/miepython/blob/master/doc/miepython_basics.ipynb) and [Mie algorithm](https://github.com/scottprahl/miepython/blob/master/doc/miepython_algorithm.ipynb) in his [miepython](https://github.com/scottprahl/miepython) work. 
+This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about Mie, Bohren and Huffman's "Absorption and Scattering of Light by Small Particles" (1983) is a good reference. Scott Prahl provides a short description of Mie basics and Mie algorithm  [here](https://github.com/scottprahl/miepython/tree/master/doc). 
 
 The Mie Simulator GUI tool has one input panel (input selection panel) and five output panels (µ<sub>s</sub>, µ<sub>s</sub>', number density, phase function and anisotropy panels) as shown below. 
 
@@ -11,7 +11,7 @@ First, users have to choose either Mono-Disperse (spherical particles of uniform
 
 **Diameter:** The current version supports sphere diameters from 0.1nm to 300μm. The diameter of spheres must be specified in micrometers (μm). 
 
-**Concentration/Volume Fraction:** Users can either specify concentration (number density) or volume fraction. The concentration must be specified as a number of spheres in a cubic millimeter. When the product of the concentration and the sphere volume exceeds one cubic millimeter, an error message will appear. The volume fraction that provides the ratio between total sphere volume and the cubic volume can be calculated by multiplying sphere concentration and sphere volume. When the volume fraction is greater than 1, an error message will appear. 
+**Concentration/Volume Fraction:** Users can either specify the concentration (number density) or the volume fraction. The concentration must be specified as a number of spheres in a cubic millimeter. When the product of the concentration and the sphere volume exceeds one cubic millimeter, an error message will appear. The volume fraction that provides the ratio between total sphere volume and the cubic volume can be calculated by multiplying sphere concentration and sphere volume. When the volume fraction is greater than 1, an error message will appear. 
 
 **Refractive index:** Users can input the refractive index of the sphere and the medium. The refractive index of the sphere can be either real or complex (real and imaginary). When it is complex, the ‘negative’ imaginary part is related to the non-dimensional representation of light absorption. We used following sign convention in our computations (van de Hulst 1957).
 <p style="text-align:center">m<sub>sphere</sub> = m<sub>real</sub> – j m<sub>imag</pre></p>
@@ -21,9 +21,13 @@ First, users have to choose either Mono-Disperse (spherical particles of uniform
 ### Parameters for Poly Disperse Selection:
 Polydisperse allows three distributions; “**Log Normal**”, “**Gaussian**” and “**Custom**”. 
 
+**_Log normal and Gaussian Selection:_**
+
 **Mean Diameter, Std. Deviation and Number of Spheres:**  Users can assign these parameters in LogNormal and Gaussian distribution selections. After setting parameters, users can click on "Show Distribution" button to check the number density distribution (number of spheres in a volume of 1mm3). In LogNormal and Gaussian setting, different spheres cannot have different refractive indexes.
 
-**Custom:** This distribution allows users to input specific spherical parameters. Here, users have the freedom to specify different refractive indexes for different spheres. Details about custom infile format and samples are given [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles)
+**_Custom Selection:_**
+
+This selection allows users to input specific spherical parameters. Here, users have the freedom to specify different refractive indexes for different spheres. Details about custom infile format and samples are given [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles)
 
 **Concentration/Volume Fraction, Refractive index and Wavelength**: These items have already been discussed in "Parameters for Mono-Disperse Selection"
 
@@ -48,4 +52,4 @@ Comparison:
 
 ![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-DisplayData.png)
 
-Edited: April 5, 2018
+Edited: June 26, 2018
