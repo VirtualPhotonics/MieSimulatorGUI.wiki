@@ -1,4 +1,4 @@
-This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about Mie, Bohren and Huffman's "Absorption and Scattering of Light by Small Particles" (1983) book, Maetzler's [research report](http://www.atmo.arizona.edu/students/courselinks/spring09/atmo656b/maetzler_mie_v2.pdf) and Scott Prahl's [Mie documents](https://github.com/scottprahl/miepython/tree/master/doc) are excellent references. 
+This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about Mie, read Bohren and Huffman's "Absorption and Scattering of Light by Small Particles" (1983) book, Maetzler's [research report](http://www.atmo.arizona.edu/students/courselinks/spring09/atmo656b/maetzler_mie_v2.pdf) or Scott Prahl's [Mie documents](https://github.com/scottprahl/miepython/tree/master/doc). 
 
 The Mie Simulator GUI tool has one input panel (input selection panel) and five output panels (µ<sub>s</sub>, µ<sub>s</sub>', number density, phase function and anisotropy panels) as shown below. 
 
@@ -32,7 +32,7 @@ This selection allows users to input specific spherical parameters. Here, users 
 **Plot Scale Y-Axis:** "Log10" selection will change the scale of the y-axis to log10. 
 
 ### Run Simulation, Display Data, Save Data, and Close Buttons:
-Click the “Run Simulation” button to compute the results. Use the “Display Data” button to display the results in a text window. Users can use the “Save Data” button to save data. The "Close" button will close the application. 
+Click the “Run Simulation” button to compute the results. Use the “Display Data” button to display the results in a text window. “Save Data” button will allow users to save selected results. The "Close" button will close the application. 
 
 ## 2. Number Density Panel
 
@@ -44,7 +44,7 @@ Bohren and Huffman's Mie algorithm computes the scattering efficiency (Qsca), th
 
 ## 4. Phase Function Panel
 
-The phase function describes the amount of light scattered into different angles. Users can either use the "Phase Function (Polar)" plot or the Phase Function (Linear)" plot. The components of the scattering amplitude matrix (S1 and S2) are given in the S1/S2 plot. Use wavelength slider to find Phase function or S1/S2 data at a specific wavelength.
+The phase function describes the amount of light scattered into different angles. Users can either use the "Phase Function (Polar)" plot or the "Phase Function (Linear)" plot. The components of the scattering amplitude matrix (S1 and S2) are given in the S1/S2 plot. Use wavelength slider to find Phase function or S1/S2 data at a specific wavelength. To change the resolution of the phase function and S1/S2, the "dtheta(dθ)" selection can be changed. 
 
 ## 5. µ<sub>s</sub>' Panel
 
