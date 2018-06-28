@@ -1,38 +1,38 @@
-This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about Mie, read Bohren and Huffman's "Absorption and Scattering of Light by Small Particles" (1983) book, Maetzler's [research report](http://www.atmo.arizona.edu/students/courselinks/spring09/atmo656b/maetzler_mie_v2.pdf) or Scott Prahl's [Mie documents](https://github.com/scottprahl/miepython/tree/master/doc). 
+This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about Mie algorithm and implementation, read Bohren and Huffman's "Absorption and Scattering of Light by Small Particles" (1983) book, Maetzler's [research report](http://www.atmo.arizona.edu/students/courselinks/spring09/atmo656b/maetzler_mie_v2.pdf) or Scott Prahl's [Mie documents](https://github.com/scottprahl/miepython/tree/master/doc). 
 
 The Mie Simulator GUI tool has one input panel (input selection panel) and five output panels (µ<sub>s</sub>, µ<sub>s</sub>', number density, phase function and anisotropy panels) as shown below. 
 
 ![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-Panels.png)
 
 ## 1. Input Selection Panel
-First, users have to choose either Mono-Disperse (spherical particles of uniform size) or Poly-Disperse (spherical particles of different size) in this panel. 
+Depending on the application, users have to select either Mono-Disperse (spherical particles of uniform size) or Poly-Disperse (spherical particles of different size) in this panel. In Mono-Disperse distribution, the analysis is restricted to spherical scatterers with similar attributes (size and refractive index). In Poly-Disperse distribution, users can simulate spherical scatters with different attributes.  
 
 ### Parameters for Mono-Disperse Selection:
 
 **Diameter:** The current version supports sphere diameters from 0.1nm to 300μm. The diameter of spheres must be specified in micrometers (μm). 
 
-**Concentration/Volume Fraction:** Users can either specify the concentration (number density) or the volume fraction. The concentration must be specified as a number of spheres in a cubic millimeter. When the product of the concentration and the sphere volume exceeds one cubic millimeter, an error message will appear. The volume fraction that provides the ratio between total sphere volume and the cubic volume can be calculated by multiplying sphere concentration and sphere volume. When the volume fraction is greater than 1, an error message will appear. After running a simulation, if users want to see the changes to the results with minor tweaks, they can use the ±5Margin slider to increase or decrease the concentration or the volume fraction.
+**Concentration/Volume Fraction:** Users can either specify the concentration (number density) or the volume fraction. The concentration must be specified as a number of spheres in a cubic millimeter. When the product of the concentration and the sphere volume exceeds one cubic millimeter, an error message may appear. The volume fraction that provides the ratio between total sphere volume and the cubic volume can be calculated by multiplying sphere concentration and sphere volume. When the volume fraction is greater than 1, an error message will appear. After running a simulation, if users want to see the changes to the results with minor tweaks, they can use the ±5Margin slider to increase or decrease the concentration or the volume fraction.
 
-**Refractive index:** Users can input the refractive index of the sphere and the medium. The refractive index of the sphere can be either real or complex (real and imaginary). When it is complex, the ‘negative’ imaginary part is related to the non-dimensional representation of light absorption. We used following sign convention in our computations (van de Hulst 1957).
+**Refractive index:** Users can input the refractive index of the sphere and the medium. The refractive index of the sphere can be either real or complex (real and imaginary). When it is complex, the ‘negative’ imaginary part is related to the non-dimensional representation of light absorption. We considered following sign convention in the simulations (van de Hulst 1957).
 <p style="text-align:center">m<sub>sphere</sub> = m<sub>real</sub> – j m<sub>imag</pre></p>
 
-**Wavelength:** Users can specify starting and ending wavelengths and wavelength step. A single wavelength can be assigned by specifying similar values to "Start" and "End" wavelengths. This tool is limited to wavelengths from 50nm to 3000nm (3µm).
+**Wavelength:** Users can specify the starting and the ending wavelengths and the wavelength step. A single wavelength can be assigned by specifying similar values in "Start" and "End" boxes. This tool is limited to wavelengths from 50nm to 3000nm (3µm).
 
 ### Parameters for Poly Disperse Selection:
 Poly-Disperse selection allows three distributions; “**Log Normal**”, “**Gaussian**” and “**Custom**”. 
 
-_Log Normal or Gaussian distribution selection:_<br>
-**Mean Diameter, Std. Deviation and Number of Spheres:**  Users can assign these parameters in LogNormal and Gaussian distribution selections. After setting parameters, users can click on "Show Distribution" button to check the number density distribution (number of spheres in a volume of 1mm3). In LogNormal and Gaussian selection, different spheres cannot have different refractive indexes.
+_"LogNormal" or "Gaussian" distribution selection:_<br>
+**Mean Diameter, Std. Deviation and Number of Spheres:**  Users can assign these parameters in "LogNormal" and "Gaussian" distribution selections. After setting parameters, users can click on "Show Distribution" button to check the number density distribution (number of spheres in a volume of 1mm3). In LogNormal and Gaussian selection, different spheres could not have different refractive indexes.
 
 _Custom Selection:_<br>
-This selection allows users to input specific spherical parameters. Here, users have the freedom to specify different refractive indexes for different spheres. Details about custom infile format and samples are given [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles)
+In this selection, users have the freedom to specify different refractive indexes for different spheres. Details about custom infile format and samples are given [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles). 
 
 **Concentration/Volume Fraction, Refractive index and Wavelength**: These items have already been discussed in "Parameters for Mono-Disperse Selection". 
 
 **Plot Scale Y-Axis:** "Log10" selection will change the scale of the y-axis to log10. 
 
 ### Run Simulation, Display Data, Save Data, and Close Buttons:
-Click the “Run Simulation” button to compute the results. Use the “Display Data” button to display the results in a text window. “Save Data” button will allow users to save selected results. The "Close" button will close the application. 
+Click the “Run Simulation” button to compute the results. Use the “Display Data” button to display the results in a text window. The “Save Data” button will allow users to save selected results. The "Close" button will close the application. 
 
 ## 2. Number Density Panel
 
@@ -40,7 +40,7 @@ This panel displays the number of spheres used in the simulation. Users can visu
 
 ## 3. µ<sub>s</sub> Panel
 
-Bohren and Huffman's Mie algorithm computes the scattering efficiency (Qsca), the extinction efficiency (Qext) and the backscattering efficiency (Qback). The simulator computes the scattering cross section (Csca), extinction cross section (Cext) and backscttering cross section (Cback) by multiplying Qsca, Qext, and Qback by the cross section (πR<sup>2</sup>) respectively. The scattering coefficient is given by the product of the scattering cross section and the number density. We use Schmitt and Kumar's  [discrete particle model](https://www.osapublishing.org/ao/abstract.cfm?uri=ao-37-13-2788) (Schmitt, App. Opt., 37(13), 1998) to compute the average scattering coefficient and cross sections. 
+Bohren and Huffman's Mie algorithm computes the scattering efficiency (Qsca), the extinction efficiency (Qext) and the backscattering efficiency (Qback). The Mie simulator computes Qsca, Qext, Qback and multiplies them by the cross section (πR<sup>2</sup>) to obtain the scattering cross section (Csca), extinction cross section (Cext) and backscttering cross section (Cback) respectively. In mono-disperse, the scattering coefficient is computed by multiplying Csca and Ns (number density). In poly-disperse distribution, the simulator considers Schmitt and Kumar's  [discrete particle model](https://www.osapublishing.org/ao/abstract.cfm?uri=ao-37-13-2788) (Schmitt, App. Opt., 37(13), 1998) to compute the scattering coefficient.  
 
 ## 4. Phase Function Panel
 
