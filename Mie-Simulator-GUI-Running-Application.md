@@ -21,10 +21,10 @@ Depending on the application, users have to select either Mono-Disperse (spheric
 ### Parameters for Poly Disperse Selection:
 Poly-Disperse selection allows three distributions; “**Log Normal**”, “**Gaussian**” and “**Custom**”. 
 
-_"LogNormal" or "Gaussian" distribution selection:_<br>
-**Mean Diameter, Std. Deviation and Number of Spheres:**  Users can assign these parameters in "LogNormal" and "Gaussian" distribution selections. After setting parameters, users can click on "Show Distribution" button to check the number density distribution (number of spheres in a volume of 1mm3). In LogNormal and Gaussian selection, different spheres could not have different refractive indexes.
+<u>"Log Normal" or "Gaussian" distribution selection:</u><br>
+**Mean Diameter, Std. Deviation and Number of Spheres:**  Users can assign these parameters in "Log Normal" and "Gaussian" distribution selections. After setting parameters, users can click on "Show Distribution" button to check the number density distribution (number of spheres in a volume of 1mm3). In Log Normal and Gaussian selection, different spheres could not have different refractive indexes.
 
-_Custom Selection:_<br>
+<u>Custom Selection:</u><br>
 In this selection, users have the freedom to specify different refractive indexes for different spheres. Details about custom infile format and samples are given [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles). 
 
 **Concentration/Volume Fraction, Refractive index and Wavelength**: These items have already been discussed in "Parameters for Mono-Disperse Selection". 
@@ -72,4 +72,4 @@ Comparison:
 
 ![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-DisplayData.png)
 
-Edited: June 26, 2018
+Edited: June 28, 2018
