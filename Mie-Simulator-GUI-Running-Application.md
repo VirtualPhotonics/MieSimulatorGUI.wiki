@@ -52,7 +52,7 @@ The phase function describes the amount of light scattered into different angles
 
 ## 6. Anisotropy Panel
 
-Anisotropy panel displays the average cosine of the phase function.  A new tab is added in Version 1.0.6 to display the forward and backward scattering percentages.
+Anisotropy panel displays the average cosine of the phase function.  The second tab displays the forward and backward scattering percentages.
 
 ## 7. Example
 This example shows a single wavelength simulation for mono-disperse spheres with a complex refractive index. The results from the Mie Simulator GUI show excellent agreement with the [Scott Prahl's Mie Scattering Calculator](https://omlc.org/calc/mie_calc.html). 
