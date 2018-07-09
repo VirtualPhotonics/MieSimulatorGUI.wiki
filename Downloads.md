@@ -2,8 +2,11 @@
 
 ## Downloads
 * ### Installers 
+   * **Windows Installer (w/ Microsoft Visual C++ 2015 libraries):** [MieSimulatorGUI_v1_1R.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.1/MieSimulatorGUI_v1_1R.msi)  - New
 
-   * **Windows Installer:** [MieSimulatorGUI_v1_1.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.1/MieSimulatorGUI_v1_1.msi)
+   * **Windows Installer:** [MieSimulatorGUI_v1_1.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.1/MieSimulatorGUI_v1_1.msi) 
+
+
 * ### Stand-alone Packages
    * **Windows Compressed Application Package:** [MieSimulatorGUI_v1_1.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.1/MieSimulatorGUI_v1_1.zip)
    * **Linux AppImage:** [MieSimulatorGUI_v1_1-x86_64.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.1/MieSimulatorGUI_v1_1-x86_64.AppImage)
