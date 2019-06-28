@@ -11,7 +11,6 @@
   * **Visit** [Latest Releases](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases)
 ## Getting Started 
 * [Windows](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Windows)
-* [Linux](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Linux)
 
 ## Release Notes
 * Instead of saving the phase function and S1/S2 data at a single wavelength, this version allows the users to save the complete phase function and S1/S2 spectrums. The users can open a tab-delimited text file using a spreadsheet program such as Excel.
