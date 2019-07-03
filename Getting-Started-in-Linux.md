@@ -1,11 +1,11 @@
 ## Application Users:
-#### AppImage:
-* Download latest "MieSimulatorGUI_vX_X.AppImage".
-* Double-click or type ```./MieSimulatorGUI_vX_X.AppImage &``` to execute.
-
 #### Compressed Application Package:
 * Download latest "MieSimulatorGUI_vX_X.tar.xz" and extract it to a folder of your choice.
 * Double-click or type ```./MieSimulatorGUI_vX_X &``` to execute.
+
+#### AppImage:
+* Download latest "MieSimulatorGUI_vX_X.AppImage".
+* Double-click or type ```./MieSimulatorGUI_vX_X.AppImage &``` to execute.
 
 ## Developers:
 These instructions are for Ubuntu 16.04 or later users. If you have a different Linux install, you may have to use different syntax.
