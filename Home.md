@@ -2,10 +2,7 @@
 The Mie Simulator GUI is an open source tool for calculating the characteristics of Mie scatterers. This user-friendly tool that is available for Windows and Linux OS, calculates the spectral dependence of the scattering coefficient, scattering cross section, reduced scattering coefficient, phase function, average cosine of the phase function, forward / backward scattering percentage and scattering matrix entries for a single or series of wavelengths. These calculations can be run for mono-disperse and poly-disperse distributions based on Lorentz-Mie solution. The tool is also capable of estimating fitting parameters from the reduced scattering coefficient curve and is limited to the characteristics of the far-field scattering pattern. The Mie Simulator algorithm is based on the BHMIE code available from Bohren and Huffman (John Wiley, 530p, 1983). For absorbing spheres, we considered van de Hulst's (1957) complex refractive index definition (m<sub>sphere</sub> = m<sub>real</sub> – j m<sub>imag</sub>). The Mie Simulator GUI can be downloaded [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Downloads)
 
 ## Acknowledgement
-The Laser Microbeam and Medical Program (LAMMP), an NIH/NIBIB Biotechnology Resource Center at the Beckman Laser Institute and Medical Clinic (http://lammp.bli.uci.edu/) uses the following acknowledgment in publications or applications that make use of this open source software or underlying technology and research:
- 
-"_**This work was made possible in part by the Laser Microbeam and Medical Program (LAMMP: P41 EB015890-33), an NIH/NIBIB Biotechnology Resource Center.**_"
 
-![LAMMP](/VirtualPhotonics/VTS/wiki/images/Home_NIH-NIBIB200.png) ![LAMMP](/VirtualPhotonics/VTS/wiki/images/Home_NIH-NIGMS200.png)
+Use the following acknowledgement in publications or applications that make use of this open source software or underlying technology and research:
 
-_The software is provided "as-is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose and non-infringement. In no event shall the authors or copyright holders be liable for any claim, damages or other liability, whether in an action of contract, tort or otherwise, arising from, out of or in connection with the software or the use or other dealings in the software._
+"This work was made possible through open-source software resources offered by the Virtual Photonics Technology Initiative, at the Beckman Laser Institute, University of California, Irvine."
