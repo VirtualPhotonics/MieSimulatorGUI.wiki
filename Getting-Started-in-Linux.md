@@ -1,7 +1,11 @@
 ## Application Users:
 #### Compressed Application Package:
 * Download latest "MieSimulatorGUI_vX_X.tar.xz" and extract it to a folder of your choice.
-* Double-click or type ```./MieSimulatorGUI_vX_X &``` to execute.
+* If Qt is not installed, bring up a terminal window and type: 
+``` sudo apt-get install qt5-default```
+  * Type ```./MieSimulatorGUI_vX_X &``` to execute (Up to version 1.1).  
+  * Type  ```./MieSimulatorGUI_vX_X.sh &``` to execute (Version 1.2).
+
 
 #### AppImage:
 * Download latest "MieSimulatorGUI_vX_X.AppImage".
