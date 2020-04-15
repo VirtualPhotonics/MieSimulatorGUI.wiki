@@ -1,4 +1,4 @@
-This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about Mie algorithm and implementation, read Bohren and Huffman's "Absorption and Scattering of Light by Small Particles" (1983) book, Maetzler's [research report](http://www.atmo.arizona.edu/students/courselinks/spring09/atmo656b/maetzler_mie_v2.pdf) or Scott Prahl's [Mie documents](https://github.com/scottprahl/miepython/tree/master/doc). 
+This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about Mie algorithm and implementation, read Bohren and Huffman's "Absorption and Scattering of Light by Small Particles" (1983) book, Maetzler's [research report](http://www.atmo.arizona.edu/students/courselinks/spring09/atmo656b/maetzler_mie_v2.pdf) or Scott Prahl's [Mie documents](https://miepython.readthedocs.io/en/latest/01_basics.html#). 
 
 The Mie Simulator GUI tool has one input panel (input selection panel) and five output panels (µ<sub>s</sub>, µ<sub>s</sub>', number density, phase function and anisotropy panels) as shown below. 
 
@@ -13,10 +13,10 @@ Depending on the application, users have to select either Mono-Disperse (spheric
 
 **Concentration/Volume Fraction:** Users can either specify the concentration (number density) or the volume fraction. The concentration must be specified as a number of spheres in a cubic millimeter. When the product of the concentration and the sphere volume exceeds one cubic millimeter, an error message may appear. The volume fraction that provides the ratio between total sphere volume and the cubic volume can be calculated by multiplying sphere concentration and sphere volume. When the volume fraction is greater than 1, an error message will appear. After running a simulation, if users want to see the changes to the results with minor tweaks, they can use the ±5Margin slider to increase or decrease the concentration or the volume fraction.
 
-**Refractive index:** Users can input the refractive index of the sphere and the medium. The refractive index of the sphere can be either real or complex (real and imaginary). When it is complex, the ‘negative’ imaginary part is related to the non-dimensional representation of light absorption. We considered following sign convention in the simulations (van de Hulst 1957).
+**Refractive index:** Users can input the refractive index of the sphere and the medium. The tool computes the relative refractive index and uses it in the calculation.  The refractive index of the sphere can be either real or complex (real and imaginary). When it is complex, the ‘negative’ imaginary part is related to the non-dimensional representation of light absorption. We considered following sign convention in the simulations (van de Hulst 1957).
 <p style="text-align:center">m<sub>sphere</sub> = m<sub>real</sub> – j m<sub>imag</pre></p>
 
-**Wavelength:** Users can specify the starting and the ending wavelengths and the wavelength step. A single wavelength can be assigned by specifying similar values in "Start" and "End" boxes. This tool is limited to wavelengths from 50nm to 3000nm (3µm).
+**Wavelength:** Specify medium wavelength. The tool converts it and uses the wavelength in vacuum/air in the calculation. Users can specify the starting and the ending wavelengths and the wavelength step. A single wavelength can be assigned by specifying similar values in "Start" and "End" boxes. This tool is limited to wavelengths from 50nm to 3000nm (3µm).
 
 ### Parameters for Poly Disperse Selection:
 Poly-Disperse selection allows three distributions; “**Log Normal**”, “**Gaussian**” and “**Custom**”. 
