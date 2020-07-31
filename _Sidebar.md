@@ -3,8 +3,8 @@
 * [Linux](/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Linux)
 ### Mie Simulator GUI
 * [Home](/VirtualPhotonics/MieSimulatorGUI/wiki)
-* [Downloads](/VirtualPhotonics/MieSimulatorGUI/wiki/Downloads)
-* [Latest Releases](/VirtualPhotonics/MieSimulatorGUI/releases)
+* [Latest Release](/VirtualPhotonics/MieSimulatorGUI/wiki/Downloads)
+* [All Downloads](/VirtualPhotonics/MieSimulatorGUI/releases)
 * [Running Application](/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Running-Application)
 * [Sample Infiles](/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles)
 
