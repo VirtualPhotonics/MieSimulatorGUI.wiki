@@ -1,4 +1,4 @@
-This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. If you want to know more about Mie algorithm and implementation, read Bohren and Huffman's "Absorption and Scattering of Light by Small Particles" (1983) book, Maetzler's [research report](http://www.atmo.arizona.edu/students/courselinks/spring09/atmo656b/maetzler_mie_v2.pdf) or Scott Prahl's [Mie documents](https://miepython.readthedocs.io/en/latest/01_basics.html#). 
+This document provides a brief description of inputs, outputs, and execution of the Mie Simulator GUI tool. To know more about Mie algorithm we used here, read Bohren and Huffman's "Absorption and Scattering of Light by Small Particles" (1983) book, Maetzler's [research report](http://www.atmo.arizona.edu/students/courselinks/spring09/atmo656b/maetzler_mie_v2.pdf) or Scott Prahl's [Mie documents](https://miepython.readthedocs.io/en/latest/01_basics.html#). 
 
 The Mie Simulator GUI tool has one input panel (input selection panel) and five output panels (µ<sub>s</sub>, µ<sub>s</sub>', number density, phase function and anisotropy panels) as shown below. 
 
