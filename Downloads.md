@@ -1,19 +1,26 @@
-# Version 1.2
+# Version 1.3
 
 ## Downloads
 * ### Installers 
-   * **Windows Installer (w/ Microsoft Visual C++ 2015 libraries):** [MieSimulatorGUI_v1_2.msi](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.2/MieSimulatorGUI_v1_2.msi)  
+
+  * **Windows Installer:** [MieSimulatorGUI_v1_3.exe](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3.exe)  
+
+  * **MacOS Installer:** [MieSimulatorGUI_v1_3.app.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3.app.zip)  
 
 * ### Stand-alone Packages
-   * **Windows Compressed Application Package:** [MieSimulatorGUI_v1_2.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.2/MieSimulatorGUI_v1_2.zip)
-   * **Linux Compressed Application Package:** [MieSimulatorGUI_v1_2.tar.xz](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.2/MieSimulatorGUI_v1_2.tar.xz)
+  * **Windows Compressed Application Package:** [MieSimulatorGUI_v1_3.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3.zip)
 
-* ### Source Codes 
+  * **MacOS Disk Image:** [MieSimulatorGUI_v1_3.dmg](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3.dmg)
+
+  * **Linux AppImage:** [MieSimulatorGUI_v1_3-x86_64.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3-x86_64.AppImage)
+
+## Source Codes 
   * **Visit** [Latest Releases](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases)
 ## Getting Started 
 * [Windows](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Windows)
 * [Linux](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Linux)
 
 ## Release Notes
-* Instead of saving the phase function and S1/S2 data at a single wavelength, this version allows the users to save full phase function spectrum and S1/S2 spectrum. The users can open saved data (.txt file) using a spreadsheet program such as Excel.
-* Simplified display data and saving data options.
+* A reduced scattering coefficient power law fitting function is added.
+* The reference wavelength that was fixed before at 1000nm can be changed.
+* Supports MacOS 
