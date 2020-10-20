@@ -1,6 +1,5 @@
 # Version 1.3
 
-## Downloads
 * ### Installers 
 
   * **Windows Installer:** [MieSimulatorGUI_v1_3.exe](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3.exe)  
@@ -22,5 +21,5 @@
 
 ## Release Notes
 * A reduced scattering coefficient power law fitting function is added.
-* The reference wavelength that was fixed before at 1000nm can be changed.
-* Supports MacOS 
+* The reference wavelength that was fixed at 1000nm for the reduced scattering coefficient power law fitting function can be selected now.
+* MacOS version is released
