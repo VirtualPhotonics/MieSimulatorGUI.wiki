@@ -13,7 +13,7 @@ Depending on the application, users have to select either Mono-Disperse (spheric
 
 **Concentration/Volume Fraction:** Users can either specify the concentration (number density) or the volume fraction. The concentration must be specified as a number of spheres in a cubic millimeter. When the product of the concentration and the sphere volume exceeds one cubic millimeter, an error message may appear. The volume fraction that provides the ratio between total sphere volume and the cubic volume can be calculated by multiplying sphere concentration and sphere volume. When the volume fraction is greater than 1, an error message will appear. After running a simulation, if users want to see the changes to the results with minor tweaks, they can use the ±5Margin slider to increase or decrease the concentration or the volume fraction.
 
-**Refractive index:** Users can input the refractive index of the sphere and the medium. The tool computes the relative refractive index and uses it in the calculation.  The refractive index of the sphere can be either real or complex (real and imaginary). When it is complex, the ‘negative’ imaginary part is related to the non-dimensional representation of light absorption. We considered following sign convention in the simulations (van de Hulst 1957).
+**Refractive index:** Users can input the refractive index of the sphere and the medium. The tool computes the relative refractive index and uses it in the calculation.  The refractive index of the sphere can be either real or complex (real and imaginary). When it is complex, the ‘negative’ imaginary part is related to the non-dimensional representation of light absorption. We considered the following sign convention in the simulations (van de Hulst 1957).
 <p style="text-align:center">m<sub>sphere</sub> = m<sub>real</sub> – j m<sub>imag</pre></p>
 
 **Wavelength:** Specify the wavelength in vacuum/air (λ<sub>vacuum</sub>) and the medium refractive index (n<sub>med</sub>). The tool does the conversion. Users can specify the starting and the ending wavelengths and the wavelength step. A single wavelength can be assigned by specifying similar values in "Start" and "End" boxes. This tool is limited to wavelengths from 50nm to 3000nm (3µm).
@@ -72,4 +72,4 @@ Comparison:
 
 ![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-DisplayData.png)
 
-Edited: April 17, 2020
+Edited: March 28, 2024
