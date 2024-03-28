@@ -9,7 +9,7 @@ Depending on the application, users have to select either Mono-Disperse (spheric
 
 ### Parameters for Mono-Disperse Selection:
 
-**Diameter:** The current version supports sphere diameters from 0.1nm to 300μm. The diameter (2R) of spheres must be specified in micrometers (μm). 
+**Diameter:** The current version supports sphere diameters from 0.1nm to 300μm. The diameter (2 x Radius) of spheres must be specified in micrometers (μm). 
 
 **Concentration/Volume Fraction:** Users can either specify the concentration (number density) or the volume fraction. The concentration must be specified as a number of spheres in a cubic millimeter. When the product of the concentration and the sphere volume exceeds one cubic millimeter, an error message may appear. The volume fraction that provides the ratio between total sphere volume and the cubic volume can be calculated by multiplying sphere concentration and sphere volume. When the volume fraction is greater than 1, an error message will appear. After running a simulation, if users want to see the changes to the results with minor tweaks, they can use the ±5Margin slider to increase or decrease the concentration or the volume fraction.
 
@@ -55,7 +55,7 @@ The phase function describes the amount of light scattered into different angles
 Anisotropy panel displays the average cosine of the phase function.  The second tab displays the forward and backward scattering percentages.
 
 ## 7. Example
-This example shows a single wavelength simulation for mono-disperse spheres with a complex refractive index. The results from the Mie Simulator GUI show excellent agreement with the [Scott Prahl's Mie Scattering Calculator](https://omlc.org/calc/mie_calc.html). 
+This example shows a single wavelength simulation for mono-disperse spheres with a complex refractive index. The results from the Mie Simulator GUI show excellent agreement with [Scott Prahl's Mie Scattering Calculator](https://omlc.org/calc/mie_calc.html). 
 
 #### Simulation parameters:
 _Sphere Diameter: 1.0microns<br>_
