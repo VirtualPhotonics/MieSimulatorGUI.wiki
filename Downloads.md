@@ -2,14 +2,19 @@
 
 * ### Installers 
 
-  * **Windows Installer:** [MieSimulatorGUI_v1_3.exe](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3.exe)  
+## Downloads 
+* ### Installers 
 
-  * **MacOS Installer:** [MieSimulatorGUI_v1_3.app.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3.app.zip)  
+  * **Windows Installer:** [MieSimulatorGUI_v1_3.exe](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3.exe)  
 
 * ### Stand-alone Packages
   * **Windows Compressed Application Package:** [MieSimulatorGUI_v1_3.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3.zip)
 
-  * **MacOS Disk Image:** [MieSimulatorGUI_v1_3.dmg](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3.dmg)
+  * **MacOS App (OS 12 Monterey):** [MieSimulatorGUI_v1_3R.app.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3R.app.zip)  
+
+  * **MacOS App (OS 10.15 Catalina):** [MieSimulatorGUI_v1_3.app.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3.app.zip)  
+
+  * **MacOS Disk Image (OS 10.15 Catalina):** [MieSimulatorGUI_v1_3.dmg](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3.dmg)
 
   * **Linux AppImage:** [MieSimulatorGUI_v1_3-x86_64.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_1.3/MieSimulatorGUI_v1_3-x86_64.AppImage)
 
