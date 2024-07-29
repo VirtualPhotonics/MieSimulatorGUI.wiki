@@ -1,7 +1,7 @@
 ### Getting Started
-* [Windows](/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Windows)
-* [Linux](/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Linux)
-* [Mac](/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-MacOS)
+* [Windows](/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-on-Windows)
+* [Linux](/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-on-Linux)
+* [Mac](/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-on-MacOS)
 ### Mie Simulator GUI
 * [Home](/VirtualPhotonics/MieSimulatorGUI/wiki)
 * [Latest Downloads](/VirtualPhotonics/MieSimulatorGUI/wiki/Downloads)
