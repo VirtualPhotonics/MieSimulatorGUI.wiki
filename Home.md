@@ -10,9 +10,10 @@ To download the latest version, click [here](https://github.com/VirtualPhotonics
 To access all releases and source codes, click [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases). 
 
 ## Documentation
- * Getting started in Windows, click [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Windows)
- * Getting started in Linux, click [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Linux)
- * To access breif description of inputs, outputs, and execution of the tool, click [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Running-Application)
+ * Getting started on Windows, click [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-on-Windows)
+ * Getting started on Linux, click [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-on-Linux)
+ * Getting started on MacOS, click [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-on-Mac)
+ * To access brief description of inputs, outputs, and execution of the tool, click [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Running-Application)
 
 ## Acknowledgement
 Use the following acknowledgement in publications or applications that make use of this open source software or underlying technology and research:
