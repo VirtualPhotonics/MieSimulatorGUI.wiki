@@ -1,4 +1,4 @@
-### Getting Started with the Application and Code
+### Getting Started with the Application and Source Code
 * [Windows](/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-on-Windows)
 * [Linux](/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-on-Linux)
 * [Mac](/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-on-Mac)
