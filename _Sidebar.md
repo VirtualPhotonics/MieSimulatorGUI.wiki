@@ -8,4 +8,4 @@
 * [Releases](/VirtualPhotonics/MieSimulatorGUI/releases)
 * [Running Application](/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Running-Application)
 * [Sample Infiles](/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles)
-
+* [Examples](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Examples/)
