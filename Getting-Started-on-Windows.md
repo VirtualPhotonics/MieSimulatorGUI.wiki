@@ -11,7 +11,7 @@
 * Download latest "MieSimulatorGUI_vX_XX.zip" and extract it to a folder of your choice.
 * Double-click on "MieSimulatorGUI_vX_XX.exe" to execute.
 
-## Download and Run Source Code:
+## Download, Install and Build Source Code:
 * Download latest source code and copy it to a folder of your choice.
 * Visit Qt downloads (https://www.qt.io/download) and look for MinGW and MinGW supported Qt version. (If you already have Microsoft Visual Studio, look for Visual studio supported Qt version).
 * Download and install Qt and minGW.
