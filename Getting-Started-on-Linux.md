@@ -12,7 +12,7 @@ If Qt is not installed, you may have to install Qt. Bring up a terminal window a
 * Download latest "MieSimulatorGUI_vX_X.AppImage".
 * Double-click or type ```./MieSimulatorGUI_vX_X.AppImage &``` to execute.
 
-## Download and Run Source Code:
+## Download, Install and Build Source Code:
 These instructions are for Ubuntu 16.04 or later users. If you have a different Linux install, you may have to use different syntax.
 * Bring up a terminal window and type: 
 ``` sudo apt-get update
