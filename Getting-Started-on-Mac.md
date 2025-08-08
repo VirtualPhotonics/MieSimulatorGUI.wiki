@@ -4,7 +4,7 @@
 * Go to Downloads folder or downloaded folder and double click.
 * If you get "mc cannot be opened because the developer cannot be verified" error, open "Security and Privacy" setting of your Mac and allow the application.
 
-## Download and Run Source Code:
+## Download,  Install and Build Source Code:
 * Download latest source code and copy it to a folder of your choice.
 * Visit Qt downloads (https://www.qt.io/download) and look for MinGW and MinGW supported Qt version. 
 * Download and install Qt.
