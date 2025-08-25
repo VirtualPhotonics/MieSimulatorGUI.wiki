@@ -13,7 +13,7 @@
 ## Getting the MieSimulatorGUI Source Code from GitHub:
 ### Downloading and Installing Prerequisites
 * Download the latest source code by navigating to the GitHub repository and clicking Code > Local > **Download ZIP**. Extract the files to a directory of your choice.
-* Go to the Qt download page and select the **Qt 6 version for macOS/Desktop with Qt Creator.
+* Go to the Qt download page and select the **Qt 6 macOS** or **Qt 6 Desktop** version and Qt Creator.
 * Download and install Qt 6.
 
 ### Building the Project
