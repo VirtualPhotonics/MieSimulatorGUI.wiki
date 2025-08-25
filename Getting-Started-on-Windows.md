@@ -2,7 +2,7 @@
 ### Windows Installer
 
 #### Install
-* Download latest "**MieSimulatorGUI_vX_XX.exe**" file.
+* Download the latest "**MieSimulatorGUI_vX_XX.exe**" file.
 * Double-click the file to run the installer and follow the on-screen instructions to complete the installation.
 * To launch the application, click the desktop or Start Menu shortcut.
 #### Uninstall
