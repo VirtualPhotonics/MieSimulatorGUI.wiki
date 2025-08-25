@@ -1,40 +1,36 @@
-This document provides a brief description of the inputs, outputs, and execution of the Mie Simulator GUI tool. The Mie Simulator GUI tool has one input panel (input selection panel) and five output panels (*µ*<sub>s</sub>, *µ*<sub>s</sub>', number density, phase function and scattering anisotropy panels) as shown below. 
+This document describes the inputs, outputs, and execution of the Mie Simulator GUI tool. It features one input panel (input selection panel) and five output panels (*µ*<sub>s</sub>, *µ*<sub>s</sub>', number density, phase function and scattering anisotropy panels) as shown below. 
 
 ![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-Panels.png)
 
 ## 1. Input Selection Panel
-Depending on the application, users can select either a Monodisperse(spherical particles of uniform size) or a Polydisperse (spherical particles of different size) distribution in this panel. Monodisperse distribution is used for analyzing spherical scatterers that all have similar attributes, such as size and refractive index. In contrast, polydisperse distribution allows users to simulate spherical scatterers with different attributes.
+This panel lets users choose between a monodisperse distribution (uniform spherical particles) or a polydisperse distribution (spherical particles of varying sizes). Monodisperse distributions are used for analyzing spheres with similar attributes, like size and refractive index. In contrast, polydisperse distributions allow for simulations with diverse sphere attributes.
 
 ### Parameters for Mono-Disperse Selection:
 
-**Diameter:** The current version supports spheres with diameters ranging from 0.1nm to 300μm. The diameter (2 x Radius) must be specified in micrometers (μm). 
+* **Diameter:** The current version supports spheres with diameters ranging from 0.1nm to 300μm. The diameter (2 x Radius) must be entered in micrometers (μm). 
 
-**Concentration:** Concentration must be entered as the number of spheres per cubic millimeter. If the total volume of the spheres exceeds one cubic millimeter (i.e., the product of the concentration and the individual sphere volume is greater than 1 mm³), an error message will appear.
+* **Concentration:** Enter the concentration as the number of spheres per cubic millimeter. The tool will display an error if the total volume of all spheres exceeds one cubic millimeter.
 
-**Volume Fraction:** The volume fraction represents the ratio of the total sphere volume to the cubic volume. It's calculated by multiplying the sphere concentration by the individual sphere volume. An error message will appear if the volume fraction exceeds 1.
+* **Volume Fraction:** This represents the ratio of the total sphere volume to the cubic volume. It's calculated by multiplying the sphere's concentration by its individual volume. An error message will appear if the volume fraction exceeds 1.
 
-**Adjusting Concentration/Volume Fraction After a Simulation:** To see how minor changes affect the results after running a simulation, use the ±5 Margin slider. This slider allows you to slightly increase or decrease either the concentration or the volume fraction.
+* **Adjusting Concentration/Volume Fraction After a Simulation:**  After running a simulation, a user can use the ±5 Margin slider to make minor adjustments to either the concentration or volume fraction to visualize how the results change.
 
-**Refractive index:** The tool allows users to specify the refractive index for both the sphere and the medium. It then computes the relative refractive index for use in subsequent calculations. The sphere's refractive index may be either real or complex. A complex refractive index indicates that the sphere absorbs light, with the negative imaginary component representing the non-dimensional absorption coefficient. Our simulations adopt the sign convention defined by van de Hulst (1957). 
-<p style="text-align:center">m<sub>sphere</sub> = m<sub>real</sub> – j m<sub>imag</pre></p>
+* **Refractive index:** Users can specify the refractive index for both the sphere and the medium. The tool then calculates the relative refractive index. The sphere's refractive index can be either a real or a complex number. A complex refractive index indicates that the sphere absorbs light, with the negative imaginary component representing the absorption coefficient. The simulations use the sign convention defined by Van de Hulst (1957).
+ 
+<div align="center">m<sub>sphere</sub> = m<sub>real</sub> – j m<sub>imag</div>
 
-**Wavelength:** Specify the wavelength in vacuum/air (λ<sub>vacuum</sub>) and the medium refractive index (n<sub>med</sub>). The tool converts these values. You can define a range by setting the start and end wavelengths and a step size. To specify a single wavelength, set the "Start" and "End" values to be the same. This tool supports wavelengths from 50nm to 3000nm (3µm).
+* **Wavelength:** Specify the wavelength in vacuum/air (λ<sub>vacuum</sub>) and the medium refractive index (n<sub>med</sub>). The tool converts these values. A user can define a range by setting the start and end wavelengths and a step size. To specify a single wavelength, set the "Start" and "End" values to be the same. This tool supports wavelengths from 50nm to 3000nm (3µm).
 
-### Parameters for Poly-disperse Selection:
-Polydisperse distribution selection allows three distributions; “**Log Normal**”, “**Gaussian**” and “**Custom**”. 
+* **Plot Scale Y-Axis:** "Log10" selection will change the scale of the y-axis to log10. 
 
-<u>"Log Normal" or "Gaussian" distribution selection:</u><br>
-**Mean Diameter, Std. Deviation and Number of Spheres:**  Users can assign parameters for the Log-Normal and Gaussian distributions. After setting the parameters, clicking the "Show Distribution" button will display the number density distribution,  (number of spheres in a volume of 1mm3). In these selections, spheres cannot have different refractive indexes. T
+### Parameters for Polydisperse Selection:
+Polydisperse distribution selection offers three distributions; “**Log Normal**”, “**Gaussian**” and “**Custom**”. 
 
-<u>Custom Selection:</u><br>
-In this selection, users can specify different refractive indexes for different spheres. Details about custom infile format and samples are provided [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles). 
+Users can set the mean diameter, standard deviation, and number of spheres for the **Log-Normal** and **Gaussian** distributions. Clicking "Show Distribution" will display the number density distribution, which represents the number of spheres in a 1mm<sup>3</sup> volume. For these distributions, all spheres must have the same refractive index. This **Custom** option allows users to specify different refractive indexes for different spheres. Starting with Version 2.0, users can also specify the refractive index of the medium, which will override the value displayed in the GUI. For details and sample formats for the custom input file, please refer to the documentation [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles). 
 
-**Concentration/Volume Fraction, Refractive index and Wavelength**: These items have already been discussed in "Parameters for Mono-disperse Selection". 
-
-**Plot Scale Y-Axis:** "Log10" selection will change the scale of the y-axis to log10. 
 
 ### Run Simulation, Display Data, Save Data, and Close Buttons:
-Click the "Run Simulation" button to compute the results. Use the "Display Data" button to show the results in a text window. The "Save Data" button allows users to save selected results. The "Close" button will close the application.. 
+Click the "**Run Simulation**" button to compute the results. Use the "**Display Data**" button to show the results in a text window. The "**Save Data**" button allows users to save selected results. The "**Close**" button will close the application.. 
 
 ## 2. Number Density Panel
 
@@ -59,4 +55,4 @@ The anisotropy (scattering asymmetry) panel displays the directional properties 
 This panel shows the reduced scattering coefficient (*µ*<sub>s</sub>'), calculated as the product of the scattering coefficient (*µ*<sub>s</sub>) and (1-*g*). *µ*<sub>s</sub>' is crucial in various fields, particularly in biomedical optics, because it allows for the non-invasive quantification of tissue properties. Users can use "µs' Power Law Fitting"  tab to compute the fitting parameters that provide a simplified functional form for the wavelength dependence of *µ*<sub>s</sub>' as described in Steve L. Jacques's review paper (Jacques, Phys. Med & Bio., 58(14), 2013).  
 
 
-Last edited: August 7, 2025
+Last edited: August 25, 2025
