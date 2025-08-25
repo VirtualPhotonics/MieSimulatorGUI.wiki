@@ -1,4 +1,4 @@
-This document describes the inputs, outputs, and execution of the Mie Simulator GUI tool. It features one input panel (input selection panel) and five output panels (*µ*<sub>s</sub>, *µ*<sub>s</sub>', number density, phase function and scattering anisotropy panels) as shown below. 
+This document describes the inputs, outputs, and execution of the Mie Simulator GUI tool. It features one input panel (input selection panel) and five output panels (*µ*<sub>s</sub> (scattering), *µ*<sub>s</sub>' (reduced scattering), number density, phase function and scattering anisotropy panels) as shown below. 
 
 ![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-Panels.png)
 
@@ -50,7 +50,7 @@ The phase function represents the angular distribution of scattered light.  The 
 
 The anisotropy (scattering asymmetry) panel displays the directional properties of the scattering phase function. The first tab presents the average cosine of the phase function (*g*), which quantifies the average scattering angle which indicates the prevalence of forward (*g*>0) vs backward scattering (*g*<0). The second tab provides the integrated forward and backward scattering fractions, offering a detailed analysis of the angular scattering distribution.
 
-## 6. *µ*<sub>s</sub>' Panel and *µ*<sub>s</sub>' Power Law Fitting Panel
+## 6. *µ*<sub>s</sub>' Panel (with *µ*<sub>s</sub>' Power Law Fitting Panel)
 
 This panel shows the reduced scattering coefficient (*µ*<sub>s</sub>'), calculated as the product of the scattering coefficient (*µ*<sub>s</sub>) and (1-*g*). *µ*<sub>s</sub>' is crucial in various fields, particularly in biomedical optics, because it allows for the non-invasive quantification of tissue properties. Users can use "µs' Power Law Fitting"  tab to compute the fitting parameters that provide a simplified functional form for the wavelength dependence of *µ*<sub>s</sub>' as described in Steve L. Jacques's review paper (Jacques, Phys. Med & Bio., 58(14), 2013).  
 
