@@ -1,16 +1,29 @@
-## Download and Run Application:
-#### MacOS App (.app) or Disk Image File (.dmg): 
-* Download latest "MieSimulatorGUI_vX_XX.app", or "MieSimulatorGUI_vX_XX.dmg".
-* Go to Downloads folder or downloaded folder and double click.
-* If you get "mc cannot be opened because the developer cannot be verified" error, open "Security and Privacy" setting of your Mac and allow the application.
+## Getting the MieSimulatorGUI App from GitHub:
+### MacOS App (.app)
+* Download the latest "**MieSimulatorGUI_vX_XX.app.zip**" file.
+* Double-click the file to open the application. 
+* If a warning appears stating the developer can't be verified, go to System Settings > Security & Privacy and click Open Anyway to continue.
 
-## Download,  Install and Build Source Code:
-* Download latest source code and copy it to a folder of your choice.
-* Visit Qt downloads (https://www.qt.io/download) and look for MinGW and MinGW supported Qt version. 
-* Download and install Qt.
-* Run Qt Creator and open "MieSimulator.pro" file.
-* In the next Window, click "Configure Project"
-* Select and Click "Build->Run qmake" and "Build->Build All", respectively.
+### MacOS DiskImage (.dmg)
+* Download the latest "**MieSimulatorGUI_vX_XX.dmg**" file.
+* Double-click the file to mount the disk image.
+* A disk image icon will appear on your desktop. Double-click it to open the folder and click on "**MieSimulatorGUI_vX_XX**".
+* If a warning appears stating the developer can't be verified, go to System Settings > Security & Privacy and click Open Anyway to continue.
+
+## Getting the MieSimulatorGUI Source Code from GitHub:
+### Downloading and Installing Prerequisites
+* Download the latest source code by navigating to the GitHub repository and clicking Code > Local > **Download ZIP**. Extract the files to a directory of your choice.
+* Go to the Qt download page and select the **Qt 6 version for macOS/Desktop with Qt Creator.
+* Download and install Qt 6.
+
+### Building the Project
+* Launch **Qt Creator** and open the "**MieSimulator.pro**" file.
+* In the next window, select proper project kit and click **Configure Project**.
+* Select **Build > Run qmake**, and then select **Build > Build Project "MieSimulatorGUI"** or press **Cmd+B**.
+
+### Running Tests and the Application
+* **To run tests**: Select **Tools > Tests > Run All Tests**.
+* **To run the application**: Select **Build > Run** or press **Cmd+R**.
 
 _Note:_<br>
 _- If you get any errors, check whether Qt and its debugger is working properly (Generate a sample Qt program and run)._
