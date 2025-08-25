@@ -21,10 +21,10 @@
 ### Building the Project
 * Launch **Qt Creator** and open the "**MieSimulator.pro**" file.
 * In the next window, select proper project kit and click **Configure Project**.
-* Select B**uild > Run qmake**, and then select **Build > Build Project "MieSimulatorGUI"** or press **Ctrl+B**.
+* Select **Build > Run qmake**, and then select **Build > Build Project "MieSimulatorGUI"** or press **Ctrl+B**.
 
-### Running Test and the Application
-* **To run test**: Select **Tools > Tests > Run All Tests**.
+### Running Tests and the Application
+* **To run tests**: Select **Tools > Tests > Run All Tests**.
 * **To run the application**: Select **Build > Run** or press **Ctrl+R**.
 
 _Note:_<br>
