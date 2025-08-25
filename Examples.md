@@ -1,4 +1,4 @@
-This example shows a single wavelength simulation for mono-disperse spheres with a complex refractive index. The results from the Mie Simulator GUI show excellent agreement with [Scott Prahl's Mie Scattering Calculator](https://omlc.org/calc/mie_calc.html). 
+This example presents a single-wavelength simulation for monodisperse spheres possessing a complex refractive index. The results from the Mie Simulator GUI demonstrate excellent agreement with Scott Prahl's Mie Scattering Calculator, with any minor discrepancies primarily attributed to the number of angular divisions employed in each calculation.
 
 #### Simulation parameters:
 _Sphere Diameter: 1.0microns<br>_
