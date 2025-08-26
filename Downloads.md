@@ -1,4 +1,4 @@
-## Version 2.0
+## Version 2.0 Pre Release
 * ### Installers 
 
   * **Windows Installer:** [MieSimulatorGUI_v2_0.exe](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0/MieSimulatorGUI_v2_0.exe)  
