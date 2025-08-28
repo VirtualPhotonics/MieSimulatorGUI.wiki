@@ -20,6 +20,7 @@ sudo apt-get install gcc
 sudo apt-get install libgl1-mesa-dev
 sudo apt-get install mesa-common-dev
 sudo apt-get install build-essential
+sudo apt install qt6-base-dev
 ```
 * Download the latest source code by navigating to the GitHub repository and clicking Code > Local > **Download ZIP**. Extract the files to a directory of your choice.
 * Go to the Qt download page and select the **Qt 6 Desktop gcc 64-bit** version.
