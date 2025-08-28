@@ -15,16 +15,16 @@ If Qt is not installed, you may have to install Qt. Bring up a terminal window a
 ### Downloading and Installing Prerequisites
 These instructions are for Ubuntu 16.04 or later users. If you have a different Linux install, you may have to use different syntax.
 * Bring up a terminal window and type: 
-``` sudo apt-get update
+``` 
+sudo apt-get update
 sudo apt-get install gcc
 sudo apt-get install libgl1-mesa-dev
 sudo apt-get install mesa-common-dev
 sudo apt-get install build-essential
-sudo apt install qt6-base-dev
 ```
 * Download the latest source code by navigating to the GitHub repository and clicking Code > Local > **Download ZIP**. Extract the files to a directory of your choice.
-* Go to the Qt download page and select the **Qt 6 Desktop gcc 64-bit** version.
-* You may also download Qt Creator at the same time or type ``` sudo apt-get install qtcreator ``` to install it.
+* Go to the Qt download page and select the **Qt 6 Desktop gcc 64-bit** version or type ``` sudo apt install qt6-base-dev ``` to install it.
+* You may also download **Qt Creator** at the same time or type ``` sudo apt-get install qtcreator ``` to install it.
 
 ### Building the Project
 * Launch **Qt Creator** and open the "**MieSimulator.pro**" file.
