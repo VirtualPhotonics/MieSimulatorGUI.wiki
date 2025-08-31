@@ -1,3 +1,5 @@
+### Example 1 (Monodisperse distribution: One Wavelength)
+
 This example presents a single-wavelength simulation for monodisperse spheres possessing a complex refractive index. The results from the Mie Simulator GUI demonstrate excellent agreement with Scott Prahl's Mie Scattering Calculator, with any minor discrepancies primarily attributed to the number of angular divisions employed in each calculation.
 
 #### Simulation parameters:
