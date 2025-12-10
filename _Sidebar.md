@@ -12,5 +12,5 @@
 ### Contributing
 * [Coding Conventions](/VirtualPhotonics/MieSimulatorGUI/wiki/Coding-Conventions)
 ### Discussions
-* [Mie Simulator Discussion](https://github.com/VirtualPhotonics/MieSimulatorGUI/discussions)
+* [MieSimulatorGUI Discussion](https://github.com/VirtualPhotonics/MieSimulatorGUI/discussions)
 * [General Discussion](https://github.com/orgs/VirtualPhotonics/discussions)
