@@ -5,7 +5,7 @@
   * ```./MieSimulatorGUI_vX_X.sh &``` to execute (Version 1.1 and after) .
   * ```./MieSimulator_vX_X &``` to execute (Up to version 1.0.8).  
 If Qt is not installed, you may have to install Qt. Bring up a terminal window and type: 
-``` sudo apt install qt6-base-dev ```
+``` sudo apt install qt6-base-dev ```. Depending on your Linux distribution, you may need to grant execute permissions by running the command ```chmod 755 MieSimulator_vX_X```.
 
 ### AppImage:
 * Download the latest "MieSimulatorGUI_vX_X.AppImage".
