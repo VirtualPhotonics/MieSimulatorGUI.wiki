@@ -9,6 +9,8 @@ If Qt is not installed, you may have to install Qt. Bring up a terminal window a
 
 ### AppImage:
 * Download the latest "MieSimulatorGUI_vX_X.AppImage".
+* Type ```chmod 755 MieSimulatorGUI_vX_X.AppImage```.
+* If ```libfuse2t64``` library is not available, type ```sudo apt install libfuse2t64```.
 * Double-click or type ```./MieSimulatorGUI_vX_X.AppImage &``` to execute.
 
 ## Getting the MieSimulatorGUI Source Code from GitHub:
