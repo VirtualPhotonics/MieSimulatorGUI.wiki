@@ -33,7 +33,7 @@
 ```
 mkdir build
 cd build
-qmake ..\Project.pro
+qmake ..\MieSimulatorGUI.pro
 mingw32-make
 .\test\release\MieSimulatorGUI_test.exe
 ```
