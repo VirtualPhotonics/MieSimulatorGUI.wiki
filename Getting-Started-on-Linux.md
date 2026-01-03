@@ -38,9 +38,11 @@ sudo apt-get install build-essential
 * **To run the application**: Select **Build > Run** or press **CTRL+R**.
 
 ### Building and Running Tests from the Command Line
+* Install Qt
+* Open **Terminal**
 * From the root directory of the project (where **MieSimulatorGUI.pro** is located), run the following commands: 
 ```
-chmod +x src/MieSimulatorGUI.pro
+chmod +x MieSimulatorGUI.pro
 mkdir -p build
 cd build
 qmake ../MieSimulatorGUI.pro
