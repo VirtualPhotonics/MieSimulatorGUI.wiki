@@ -28,15 +28,17 @@
 * **To run the application**: Select **Build > Run** or press **Ctrl+R**.
 
 ### Building and Running Tests from the Command Line
-* **Install** mingw32
-* From the root directory of the project (where **MieSimulatorGUI.pro** is located), run the following commands: 
+* **Install** Qt and mingw32
+* Open **Command Prompt** (cmd)
+* From the root directory of the project (where **MieSimulatorGUI.pro** is located), run the following commands:  
 ```
 mkdir build
 cd build
-qmake ..\MieSimulatorGUI.pro
-mingw32-make
+C:\Qt\6.2.4\mingw_64/bin\qmake.exe ..\MieSimulatorGUI.pro
+C:\Qt\Tools\mingw1120_64\bin\mingw32-make.exe qmake_all
 .\test\release\MieSimulatorGUI_test.exe
 ```
+Assuming Qt 6.2.4 and mingw1120
 
 _Note:_<br>
 _- If you get any errors, check whether Qt and its debugger is working properly (Generate a sample Qt program and run)._
