@@ -42,7 +42,7 @@ sudo apt-get install build-essential
 ```
 mkdir build
 cd build
-qmake ..\MieSimulatorGUI.pro
+qmake ../MieSimulatorGUI.pro
 make
 ./test/MieSimulatorGUI_test
 ```
