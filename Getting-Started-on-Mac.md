@@ -25,5 +25,15 @@
 * **To run tests**: Select **Tools > Tests > Run All Tests**.
 * **To run the application**: Select **Build > Run** or press **Cmd+R**.
 
+### Building and Running Tests from the Command Line
+* From the root directory of the project (where **MieSimulatorGUI.pro** is located), run the following commands: 
+```
+mkdir build
+cd build
+qmake ../MieSimulatorGUI.pro
+make
+./test/MieSimulatorGUI_test
+```
+
 _Note:_<br>
 _- If you get any errors, check whether Qt and its debugger is working properly (Generate a sample Qt program and run)._
