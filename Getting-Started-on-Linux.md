@@ -40,11 +40,14 @@ sudo apt-get install build-essential
 ### Building and Running Tests from the Command Line
 * From the root directory of the project (where **MieSimulatorGUI.pro** is located), run the following commands: 
 ```
-mkdir build
+chmod +x src/MieSimulatorGUI.pro
+mkdir -p build
 cd build
 qmake ../MieSimulatorGUI.pro
-make
-./test/MieSimulatorGUI_test
+make -j$(nproc)
+cd test
+chmod +x MieSimulatorGUI_test
+./MieSimulatorGUI_test
 ```
 
 _Note:_<br>
