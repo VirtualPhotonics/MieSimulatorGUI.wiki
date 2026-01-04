@@ -10,14 +10,14 @@
 
   * **MacOS Disk Image:** [MieSimulatorGUI_v2_0.dmg](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0/MieSimulatorGUI_v2_0.dmg)
 
-  * **Linux AppImage:** Pending
+  * **Linux AppImage:** In Process
 
 ## Source Codes 
   * **Visit** [Latest Releases](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases)
 
 ## Getting Started 
 * [Windows](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Windows)
-<!---* [Linux](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Linux)  -->
+* [Linux](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Linux) 
 * [MacOS](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Mac)
 
 ## Release Notes
