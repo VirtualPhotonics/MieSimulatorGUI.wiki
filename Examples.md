@@ -11,11 +11,11 @@ _Wavelength: 632.8nm<br>_
 _Number Density: 1e8spheres/mm3<br>_
 _Number of Angles: 360 (dtheta = π/360 = 0.5˚)_
 
-![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-MieSimulator.png)
+![Mie-Example1](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-MieSimulator.png)
 
 Comparison:
 
-![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-DisplayData.png)
+![Mie-Example1](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-DisplayData.png)
 
 --------------------------------------------------------------------------------------------------
 ### Example 2: Polydisperse Distribution (Multi-Wavelength) – Scattering of Intralipid Phantoms
@@ -34,4 +34,7 @@ _Wavelength: 600 nm to 1000 nm in 10 nm steps<br>_
 _Volume Fraction: 0.227 <br>_
 _Number of Angles: 360 (dtheta = π/360 = 0.5˚)_
 
-![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application2-MieSimulator.png)
+![Mie-Example2](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application2-MieSimulator.png)
+
+![Mie-Example2](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application2-DisplayData.png)
+
