@@ -2,20 +2,20 @@
 ### Windows Installer
 
 #### Install
-* Download the latest "**MieSimulatorGUI_vX_XX.exe**" file.
+* Download the latest ["**MieSimulatorGUI_vX_XX.exe**"](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases) file.
 * Double-click the file to run the installer and follow the on-screen instructions to complete the installation.
 * To launch the application, click the desktop or Start Menu shortcut.
 #### Uninstall
 * Find the Mie Simulator GUI in the installed programs list (Control Panel > Program and Features) and uninstall the application.
 
 ### Windows Stand-alone package
-* Download and extract the latest "**MieSimulatorGUI_vX_XX.zip**" file to a directory of your choice.
+* Download and extract the latest ["**MieSimulatorGUI_vX_XX.zip**"](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases) file to a directory of your choice.
 * To launch the application, open the folder and click "**MieSimulatorGUI_vX_XX.exe**".
 
 ## Getting the MieSimulatorGUI Source Code from GitHub:
 ### Downloading and Installing Prerequisites
-* Download the latest source code by navigating to the GitHub repository and clicking Code > Local > **Download ZIP**. Extract the files to a directory of your choice.
-* Go to the [Qt download page](https://www.qt.io/development/download-open-source) and select the **Qt 6 version that supports MinGW**. (If you are using Microsoft Visual Studio, choose the Qt 6 version that corresponds to your Visual Studio version.)
+* Download the latest source code by navigating to the [GitHub repository](https://github.com/VirtualPhotonics/MieSimulatorGUI) by clicking Code > Local > **Download ZIP**. Extract the files to a directory of your choice.
+* Go to the [Qt download page](https://www.qt.io/development/download-open-source) and select the **Qt 6 version that supports MinGW**. (If you are currently using Microsoft Visual Studio C++, choose the Qt 6 version that corresponds to your Visual Studio version.)
 * Download and install Qt 6, including the recommended version of **MinGW** suggested by the Qt installer.
 
 ### Building the Project
@@ -28,9 +28,10 @@
 * **To run the application**: Select **Build > Run** or press **Ctrl+R**.
 
 ### Building and Running Tests from the Command Line
-* **Install** Qt and mingw32
-* Open **Command Prompt** (cmd)
-* From the root directory of the project (where **MieSimulatorGUI.pro** is located), run the following commands:  
+* **Install** [Qt](https://www.qt.io/development/download-open-source) and corresponding [mingw32](https://www.qt.io/development/download-open-source).
+* Open **Command Prompt** (cmd).
+* From the root directory of the project (where **MieSimulatorGUI.pro** is located), run the following commands (These commands are based on Qt 6.2.4 and MinGW 11.2.0. Update the file paths to match your specific version and environment.):
+ 
 ```
 mkdir build
 cd build
@@ -38,7 +39,6 @@ C:\Qt\6.2.4\mingw_64/bin\qmake.exe ..\MieSimulatorGUI.pro
 C:\Qt\Tools\mingw1120_64\bin\mingw32-make.exe qmake_all
 .\test\release\MieSimulatorGUI_test.exe
 ```
-Assuming Qt 6.2.4 and mingw1120
 
 _Note:_<br>
 _- If you get any errors, check whether Qt and its debugger is working properly (Generate a sample Qt program and run)._
