@@ -15,7 +15,7 @@
 ## Getting the MieSimulatorGUI Source Code from GitHub:
 ### Downloading and Installing Prerequisites
 * Download the latest source code by navigating to the GitHub repository and clicking Code > Local > **Download ZIP**. Extract the files to a directory of your choice.
-* Go to the Qt download page and select the **Qt 6 version that supports MinGW**. (If you are using Microsoft Visual Studio, choose the Qt 6 version that corresponds to your Visual Studio version.)
+* Go to the [Qt download page](https://www.qt.io/development/download-open-source) and select the **Qt 6 version that supports MinGW**. (If you are using Microsoft Visual Studio, choose the Qt 6 version that corresponds to your Visual Studio version.)
 * Download and install Qt 6, including the recommended version of **MinGW** suggested by the Qt installer.
 
 ### Building the Project
