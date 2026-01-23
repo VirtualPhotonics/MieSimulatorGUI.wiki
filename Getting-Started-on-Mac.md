@@ -1,20 +1,19 @@
 ## Getting the MieSimulatorGUI App from GitHub:
 ### MacOS App (.app)
-* Download the latest "**MieSimulatorGUI_vX_XX.app.zip**" file.
+* Download the latest ["**MieSimulatorGUI_vX_XX.app.zip**"](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases) file.
 * Double-click the file to open the application. 
 * If a warning appears stating the developer can't be verified, go to System Settings > Security & Privacy and click Open Anyway to continue.
 
 ### MacOS DiskImage (.dmg)
-* Download the latest "**MieSimulatorGUI_vX_XX.dmg**" file.
+* Download the latest ["**MieSimulatorGUI_vX_XX.dmg**"](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases) file.
 * Double-click the file to mount the disk image.
 * A disk image icon will appear on your desktop. Double-click it to open the folder and click on "**MieSimulatorGUI_vX_XX**".
 * If a warning appears stating the developer can't be verified, go to System Settings > Security & Privacy and click Open Anyway to continue.
 
 ## Getting the MieSimulatorGUI Source Code from GitHub:
 ### Downloading and Installing Prerequisites
-* Download the latest source code by navigating to the GitHub repository and clicking Code > Local > **Download ZIP**. Extract the files to a directory of your choice.
-* Go to the [Qt download page](https://www.qt.io/development/download-open-source) and select the **Qt 6 macOS** or **Qt 6 Desktop** version and Qt Creator.
-* Download and install Qt 6.
+* Download the latest source code by navigating to the [GitHub repository](https://github.com/VirtualPhotonics/MieSimulatorGUI) by clicking Code > Local > **Download ZIP**. Extract the files to a directory of your choice.
+* Go to the [Qt download page](https://www.qt.io/development/download-open-source) and select the **Qt 6 macOS** or **Qt 6 Desktop** version and **Qt Creator**, then proceed with the installation.
 
 ### Building the Project
 * Launch **Qt Creator** and open the "**MieSimulator.pro**" file.
