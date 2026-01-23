@@ -28,7 +28,7 @@
 * **To run the application**: Select **Build > Run** or press **Ctrl+R**.
 
 ### Building and Running Tests from the Command Line
-* **Install** [Qt](https://www.qt.io/development/download-open-source) and corresponding [mingw32](https://www.qt.io/development/download-open-source).
+* **Install** [Qt and corresponding mingw32 or Visual Studio Version](https://doc.qt.io/qt-6/windows.html).
 * Open **Command Prompt** (cmd).
 * From the root directory of the project (where **MieSimulatorGUI.pro** is located), run the following commands (These commands are based on Qt 6.2.4 and MinGW 11.2.0. Update the file paths to match your specific version and environment.):
  
