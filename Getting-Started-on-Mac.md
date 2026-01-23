@@ -25,7 +25,7 @@
 * **To run the application**: Select **Build > Run** or press **Cmd+R**.
 
 ### Building and Running Tests from the Command Line
-* Install Qt
+* Install [Qt for macOS](https://doc.qt.io/qt-6/macos.html)
 * Open **Terminal**
 * From the root directory of the project (where **MieSimulatorGUI.pro** is located), run the following commands: 
 ```
