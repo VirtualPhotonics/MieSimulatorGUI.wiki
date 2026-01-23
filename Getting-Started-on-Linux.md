@@ -25,7 +25,7 @@ sudo apt-get install mesa-common-dev
 sudo apt-get install build-essential
 ```
 * Download the latest source code by navigating to the GitHub repository and clicking Code > Local > **Download ZIP**. Extract the files to a directory of your choice.
-* Go to the Qt download page and select the **Qt 6 Desktop gcc 64-bit** version or type ``` sudo apt install qt6-base-dev ``` to install it.
+* Go to the [Qt download page](https://www.qt.io/development/download-open-source) and select the **Qt 6 Desktop gcc 64-bit** version or type ``` sudo apt install qt6-base-dev ``` to install it.
 * You may also download **Qt Creator** at the same time or type ``` sudo apt-get install qtcreator ``` to install it.
 
 ### Building the Project
