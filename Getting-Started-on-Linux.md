@@ -38,7 +38,7 @@ sudo apt-get install build-essential
 * **To run the application**: Select **Build > Run** or press **CTRL+R**.
 
 ### Building and Running Tests from the Command Line
-* Install Qt for your Linux environment
+* Install [Qt for your Linux environment](https://doc.qt.io/qt-6/linux.html)
 * Open **Terminal**
 * From the root directory of the project (where **MieSimulatorGUI.pro** is located), run the following commands: 
 ```
