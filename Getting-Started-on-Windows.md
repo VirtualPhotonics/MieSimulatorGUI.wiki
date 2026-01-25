@@ -3,7 +3,7 @@
 
 #### Install
 * Download the latest ["**MieSimulatorGUI_vX_XX.exe**"](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases) file.
-* Double-click the file to run the installer and follow the on-screen instructions to complete the installation.
+* Double-click the file to run the installer and follow the on-screen instructions to complete the installation. If the '**Windows protected your PC**' warning appears, click '**More info**' and then select **Run anyway** to proceed.
 * To launch the application, click the desktop or Start Menu shortcut.
 #### Uninstall
 * Find the Mie Simulator GUI in the installed programs list (Control Panel > Program and Features) and uninstall the application.
