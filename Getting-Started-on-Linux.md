@@ -16,7 +16,7 @@ If Qt is not installed, you may have to install Qt. Bring up a terminal window a
 ## Getting the MieSimulatorGUI Source Code from GitHub:
 ### Installing Prerequisites
 These instructions are for [Ubuntu](https://ubuntu.com/desktop) 16.04 or later. If you are using a different Linux distribution, adapt the syntax as needed.
-* Update and Install System Dependencies: Open a terminal and execute the following commands to ensure your compiler and graphics libraries are up to date.
+* Update and install System Dependencies: Open a terminal and execute the following commands to ensure your compiler and graphics libraries are up to date.
 ``` 
 sudo apt-get update
 sudo apt-get install gcc
@@ -24,7 +24,7 @@ sudo apt-get install libgl1-mesa-dev
 sudo apt-get install mesa-common-dev
 sudo apt-get install build-essential
 ```
-* Install Qt 6: Use one of the following two methods:
+* [Install Qt 6](https://doc.qt.io/qt-6/linux.html): Use one of the following two methods:
    * **Terminal Installation:** Run the following command to install the development libraries and the IDE directly. `sudo apt install qt6-base-dev qtcreator`
    * **Manual Installation:** Visit the [Qt download page](https://www.qt.io/development/download-open-source) and select **Qt 6 Desktop gcc 64-bit** or a version compatible with your environment. Run the Installer and follow the setup prompts to install Qt 6. Ensure that the Qt Creator IDE is selected during the installation process.
 * Obtain the Source Code: Use one of the following two methods:
