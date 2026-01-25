@@ -11,12 +11,16 @@
 * If a warning appears stating the developer can't be verified, go to System Settings > Security & Privacy and click Open Anyway to continue.
 
 ## Getting the MieSimulatorGUI Source Code from GitHub:
-### Downloading and Installing Prerequisites
-* Download the latest source code by navigating to the [GitHub repository](https://github.com/VirtualPhotonics/MieSimulatorGUI) by clicking Code > Local > **Download ZIP**. Extract the files to a directory of your choice.
-* Go to the [Qt download page](https://www.qt.io/development/download-open-source) and select the **Qt 6 macOS** or **Qt 6 Desktop** version and **Qt Creator**, then proceed with the installation.
+### Installing Prerequisites
+* Install Xcode: Follow the instructions provided on the [Qt for macOS](https://doc.qt.io/qt-6/macos.html) page to install and configure Xcode correctly.
+* Download Qt 6: Visit the [Qt download page](https://www.qt.io/development/download-open-source) and select the version compatible with environment.
+* Run the Installer: Follow the setup prompts to install Qt 6. Ensure that the Qt Creator IDE is selected during the installation process.
+* Obtain the Source Code: Use one of the following two methods:
+  * **git Clone:** Clone the source code from GitHub using the command: `git clone https://github.com/VirtualPhotonics/MieSimulatorGUI.git`. This will create a 'MieSimulatorGUI' directory in your current location.
+  * **ZIP Download:** Navigate to the [GitHub repository](https://github.com/VirtualPhotonics/MieSimulatorGUI) and select Code > Download ZIP. Extract the files to your preferred directory.
 
 ### Building the Project
-* Launch **Qt Creator** and open the "**MieSimulator.pro**" file.
+* Launch **Qt Creator** and open the "**MieSimulatorGUI.pro**" file.
 * In the next window, select proper project kit and click **Configure Project**.
 * Select **Build > Run qmake**, and then select **Build > Build Project "MieSimulatorGUI"** or press **Cmd+B**.
 
@@ -25,7 +29,6 @@
 * **To run the application**: Select **Build > Run** or press **Cmd+R**.
 
 ### Building and Running Tests from the Command Line
-* Install [Qt for macOS](https://doc.qt.io/qt-6/macos.html)
 * Open **Terminal**
 * From the root directory of the project (where **MieSimulatorGUI.pro** is located), run the following commands: 
 ```
