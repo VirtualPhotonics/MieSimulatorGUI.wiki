@@ -14,9 +14,9 @@ If Qt is not installed, you may have to install Qt. Bring up a terminal window a
 * Double-click or type ```./MieSimulatorGUI_vX_X.AppImage &``` to execute.
 
 ## Getting the MieSimulatorGUI Source Code from GitHub:
-### Downloading and Installing Prerequisites
-These instructions are for [Ubuntu](https://ubuntu.com/desktop) 16.04 or later users. If you have a different Linux install, you may have to use different syntax.
-* Bring up a terminal window and type: 
+### Installing Prerequisites
+These instructions are for [Ubuntu](https://ubuntu.com/desktop) 16.04 or later. If you are using a different Linux distribution, adapt the syntax as needed.
+* Update and Install System Dependencies: Open a terminal and execute the following commands to ensure your compiler and graphics libraries are up to date.
 ``` 
 sudo apt-get update
 sudo apt-get install gcc
@@ -24,12 +24,15 @@ sudo apt-get install libgl1-mesa-dev
 sudo apt-get install mesa-common-dev
 sudo apt-get install build-essential
 ```
-* Download the latest source code by navigating to the [GitHub repository](https://github.com/VirtualPhotonics/MieSimulatorGUI) by clicking Code > Local > **Download ZIP**. Extract the files to a directory of your choice.
-* Go to the [Qt download page](https://www.qt.io/development/download-open-source) and select the **Qt 6 Desktop gcc 64-bit** version or type ``` sudo apt install qt6-base-dev ``` to install it.
-* You may also download **Qt Creator** at the same time or type ``` sudo apt-get install qtcreator ``` to install it.
+* Install Qt 6: Use one of the following two methods:
+   * **Terminal Installation:** Run the following command to install the development libraries and the IDE directly. `sudo apt install qt6-base-dev qtcreator`
+   * **Manual Installation:** Visit the [Qt download page](https://www.qt.io/development/download-open-source) and select **Qt 6 Desktop gcc 64-bit** or a version compatible with your environment. Run the Installer and follow the setup prompts to install Qt 6. Ensure that the Qt Creator IDE is selected during the installation process.
+* Obtain the Source Code: Use one of the following two methods:
+  * **git Clone:** Clone the source code from GitHub using the command: `git clone https://github.com/VirtualPhotonics/MieSimulatorGUI.git`. This will create a 'MieSimulatorGUI' directory in your current directory.
+  * **ZIP Download:** Navigate to the [GitHub repository](https://github.com/VirtualPhotonics/MieSimulatorGUI) and select Code > Download ZIP. Extract the files to your preferred directory.
 
 ### Building the Project
-* Launch **Qt Creator** and open the "**MieSimulator.pro**" file.
+* Launch **Qt Creator** and open the "**MieSimulatorGUI.pro**" file.
 * In the next window, select proper project kit and click **Configure Project**.
 * Select **Build > Run qmake**, and then select **Build > Build Project "MieSimulatorGUI"** or press **CTRL+B**.
 
@@ -38,7 +41,6 @@ sudo apt-get install build-essential
 * **To run the application**: Select **Build > Run** or press **CTRL+R**.
 
 ### Building and Running Tests from the Command Line
-* Install [Qt for your Linux environment](https://doc.qt.io/qt-6/linux.html)
 * Open **Terminal**
 * From the root directory of the project (where **MieSimulatorGUI.pro** is located), run the following commands: 
 ```
