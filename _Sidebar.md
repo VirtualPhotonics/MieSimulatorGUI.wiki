@@ -10,6 +10,7 @@
 * [Sample Infiles](/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles)
 * [Examples](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Examples/)
 ### Contributing
+* [Contribution Workflow](/VirtualPhotonics/MieSimulatorGUI/wiki/Contribution-Workflow)
 * [Coding Conventions](/VirtualPhotonics/MieSimulatorGUI/wiki/Coding-Conventions)
 ### Discussions
 * [MieSimulatorGUI Discussion](https://github.com/VirtualPhotonics/MieSimulatorGUI/discussions)
