@@ -17,10 +17,10 @@
 * Download Qt 6: Visit the [Qt download page](https://www.qt.io/development/download-open-source) and select the version compatible with your environment:
   * Select **MinGW** if you prefer the minimalist GNU for Windows.
   * Select **MSVC** if you use Microsoft Visual Studio. Choose the Qt 6 version that matches your specific Visual Studio release.
-* Run the Installer: Install Qt 6 and ensure you include the version of MinGW (or MSVC) recommended by the installer.
+* Run the Installer: Install Qt 6 and ensure you include the version of MinGW (or MSVC) recommended by the installer. Ensure that the Qt Creator IDE is selected during the installation process.
 * Obtain the Source Code: Use one of the following two methods:
   * **git Clone:** Clone the source code from GitHub using the command: `git clone https://github.com/VirtualPhotonics/MieSimulatorGUI.git`. This will create a 'MieSimulatorGUI' folder in your current directory.
-  * **ZIP Download:** Navigate to the [GitHub repository](https://github.com/VirtualPhotonics/MieSimulatorGUI) and select Code > Download ZIP. Extract the contents to your preferred directory.
+  * **ZIP Download:** Navigate to the [GitHub repository](https://github.com/VirtualPhotonics/MieSimulatorGUI) and select Code > Download ZIP. Extract the files to your preferred directory.
 
 ### Building the Project
 * Launch **Qt Creator** and open the "**MieSimulatorGUI.pro**" file.
