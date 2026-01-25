@@ -14,7 +14,7 @@
 
 ## Getting the MieSimulatorGUI Source Code from GitHub:
 ### Installing Prerequisites
-* Download Qt 6: Visit the [Qt download page](https://www.qt.io/development/download-open-source) and select the version compatible with your environment:
+* Download Qt 6: Visit the [Qt download page](https://www.qt.io/development/download-open-source) and select the version compatible with [your environment](https://doc.qt.io/qt-6/windows.html):
   * Select **MinGW** if you prefer the minimalist GNU for Windows.
   * Select **MSVC** if you use Microsoft Visual Studio. Choose the Qt 6 version that matches your specific Visual Studio release.
 * Run the Installer: Install Qt 6 and ensure you include the version of MinGW (or MSVC) recommended by the installer. Ensure that the Qt Creator IDE is selected during the installation process.
