@@ -2,12 +2,14 @@ The independent scattering approximation assumes that the total scattering from 
 
 Based on established literature, the transition between regimes is determined by the volume fraction ($f_v$)
 * **$f_v \le  0.006$**: **Independent Scattering** – Interactions between particles are negligible (Tien and Drolen (1987)).
-* $0.006 < f_v \le 0.1$: **Transitional Regime** – Dependent effects may occur depending on the ratio of interparticle distance ($c$) and wavelength ($\lambda$)). According to Galy et al. (2020), the threshold for independent behavior depends on the size parameter ($\chi = \pi D/\lambda$): 
+* $0.006 < f_v \le 0.1$: **Transitional Regime** – Dependent effects may occur depending on the ratio of interparticle distance ($c$) and wavelength ($\lambda$). According to Galy et al. (2020), the threshold for independent behavior depends on the size parameter ($\chi = \pi D/\lambda$): 
    * For $\chi \leq 2$, independent scattering requires $c/\lambda > 2$.
    * For $\chi > 2$, independent scattering requires $c/\lambda > 5$.
 * $f_v > 0.1$: **Dependent Scattering** Near-field interactions and coherent scattering effects dominate (Tien and Drolen, 1987). Furthermore, Yalcin et al. (2022) reinforces that in thick and concentrated suspensions reaching $f_v$ values of $0.2$ to $0.3$, dependent effects are the defining characteristic of the medium.
 
-MieSimulatorGUI provides an automated warning message whenever the input parameters enter the Transitional or Dependent regimes based on the criteria above.
+MieSimulatorGUI provides the following warning message whenever the input parameters enter the Transitional or Dependent regimes based on the criteria above.
+
+`The volume fraction (or concentration) exceeds the limits of the independent scattering approximation used by this tool. Since this tool is best suited for dilute mixtures, the results should be interpreted with caution.`
 
 **References:**
 
