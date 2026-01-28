@@ -1,7 +1,7 @@
 The independent scattering approximation assumes that the total scattering from a group of particles is simply the linear sum of the scattering from each individual particle. This assumption fails in densely packed media, where near-field interactions cause "dependent" scattering effects as particles influence one another’s electromagnetic fields.
 
 Based on established literature, the transition between regimes is determined by the volume fraction ($f_v$)
-* **$f_v \le  0.006$**: **Independent Scattering** – Interactions between particles are negligible (Tien and Drolen (1987)).  However, for particles with a size parameter ($\chi = \pi D/\lambda$)  $\chi > 0.388$, the tool continues to verify the clearance to wavelength ratio ($c/\lambda$) to ensure farfield interference is not present.
+* **$f_v \le  0.006$**: **Independent Scattering** – Interactions between particles are negligible (Tien and Drolen (1987)).  However, for particles with a size parameter ($\chi = \pi D/\lambda$)  $\chi > 0.388$, the tool continues to verify the clearance ($c$) to wavelength ($\lambda$) ratio to ensure farfield interference is not present.
 * $0.006 < f_v \le 0.1$: **Transitional Regime** – Dependent effects may occur depending on the ratio of interparticle distance and wavelength. According to Galy et al. (2020), the threshold for independent behavior is defined by the following geometric criteria: 
    * For $\chi \leq 2$, independent scattering requires $c/\lambda > 2$.
    * For $\chi > 2$, independent scattering requires $c/\lambda > 5$.
