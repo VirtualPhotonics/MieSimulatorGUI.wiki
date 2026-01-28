@@ -9,7 +9,8 @@ Based on established literature, the transition between regimes is determined by
 
 MieSimulatorGUI provides the following warning message whenever the input parameters enter the Transitional or Dependent regimes based on the criteria above.
 
-`The volume fraction (or concentration) exceeds the limits of the independent scattering approximation used by this tool. Since this tool is best suited for dilute mixtures, the results should be interpreted with caution.`
+`High Volume Fraction Alert: The current volume fraction (or concentration) exceeds the recommended range for independent scattering. Since MieSimulatorGUI is best suited for dilute mixtures, results at this concentration should be interpreted with caution.`
+
 
 **References:**
 
