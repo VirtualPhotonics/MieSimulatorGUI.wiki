@@ -73,10 +73,16 @@ Near-field interactions and coherent scattering effects dominate (Tien and Drole
 
 ### Transitional Regime ($0.006 < f_v \leq 0.1$)
 
-Dependent effects may occur based on the ratio of interparticle distance and wavelength. Per Galy et al. (2020), the threshold for independent behavior is:
+Dependent effects may occur based on the ratio of interparticle distance and wavelength. 
 
-* If $\chi \leq 2$: Requires $c/\lambda > 2$ for independent scattering.
-* If $\chi > 2$: Requires $c/\lambda > 5$ for independent scattering.
+* Per Galy et al. (2020), the threshold for independent behavior is:
+
+  * If $\chi \leq 2$: Requires $c/\lambda > 2$ for independent scattering.
+  * If $\chi > 2$: Requires $c/\lambda > 5$ for independent scattering.
+
+* Per Tien and Drolen (1987), the threshold for independent behavior is:
+
+  * $c/\lambda > 0.5$ for independent scattering.
 
 ### Low Concentration Regime ($f_v \leq 0.006$)
 
@@ -84,8 +90,7 @@ Interactions between particles are generally negligible (Tien and Drolen, 1987).
 
 ## User Alerts
 
-MieSimulatorGUI provides a warning message whenever the input parameters enter the Transitional or Dependent regimes based on the criteria above.
-
+Whenever input parameters deviate from the criteria for independent scattering, MieSimulatorGUI displays a warning message..
 
 
 ## References
