@@ -38,3 +38,4 @@ _Number of Angles: 360 (dtheta = π/360 = 0.5˚)_
 
 ![Mie-Example2](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application2-DisplayData.png)
 
+Even though these values may deviate from independent scattering approximation, they remain comparable to experimental data ([Aernouts2013](https://doi.org/10.1364/OE.21.032450)) and can be exported as text data files for further analysis.
