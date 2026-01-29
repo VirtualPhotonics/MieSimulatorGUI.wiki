@@ -10,6 +10,7 @@
 * [Sample Infiles](/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles)
 * [Examples](/VirtualPhotonics/MieSimulatorGUI/wiki/Examples)
 * [Independent Scattering Approximation](/VirtualPhotonics/MieSimulatorGUI/wiki/Independent-Scattering-Approximation)
+* [Scattering Regime Analysis](/VirtualPhotonics/MieSimulatorGUI/wiki/Scattering-Regime-Analysis)
 ### Contributing
 * [Contribution Workflow](/VirtualPhotonics/MieSimulatorGUI/wiki/Contribution-Workflow)
 * [Coding Conventions](/VirtualPhotonics/MieSimulatorGUI/wiki/Coding-Conventions)
