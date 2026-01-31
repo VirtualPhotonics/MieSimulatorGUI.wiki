@@ -86,7 +86,7 @@ Dependent effects may occur based on the ratio of interparticle distance and wav
 
 ### Low Concentration Regime ($f_v \leq 0.006$)
 
-Interactions between particles are generally negligible (Tien and Drolen, 1987). However, if the Size Parameter $\chi > 0.388$, the tool still verifies the Clearance-to-Wavelength ratio to ensure far-field interference is not present.
+Interactions between particles are generally negligible (Tien and Drolen, 1987). However, if the Size Parameter $\chi > 0.388$, the tool still verifies the Clearance-to-Wavelength ratio to ensure far-field interference is not present (Galy et al., 2020).
 
 ## User Alerts
 
