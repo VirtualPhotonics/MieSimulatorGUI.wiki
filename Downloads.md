@@ -1,19 +1,19 @@
-## Version 2.0
+## Version 2.0-beta
 
 ### Downloads
 
 * ### Installers 
 
-  * **Windows Installer:** [MieSimulatorGUI_v2_0.exe](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0/MieSimulatorGUI_v2_0.exe)  
+  * **Windows Installer:** [MieSimulatorGUI_v2_0.exe](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0_beta/MieSimulatorGUI_v2_0.exe)  
 
-  * **MacOS Installer:** [MieSimulatorGUI_v2_0.app.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0/MieSimulatorGUI_v2_0.app.zip)  
+  * **MacOS Installer:** [MieSimulatorGUI_v2_0.app.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0_beta/MieSimulatorGUI_v2_0.app.zip)  
 
 * ### Stand-alone Packages
-  * **Windows Compressed Application Package:** [MieSimulatorGUI_v2_0.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0/MieSimulatorGUI_v2_0.zip)
+  * **Windows Compressed Application Package:** [MieSimulatorGUI_v2_0.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0_beta/MieSimulatorGUI_v2_0.zip)
 
-  * **MacOS Disk Image:** [MieSimulatorGUI_v2_0.dmg](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0/MieSimulatorGUI_v2_0.dmg)
+  * **MacOS Disk Image:** [MieSimulatorGUI_v2_0.dmg](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0_beta/MieSimulatorGUI_v2_0.dmg)
 
-  * **Linux AppImage:** [MieSimulatorGUI_v2_0.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0/MieSimulatorGUI_v2_0.AppImage)
+  * **Linux AppImage:** [MieSimulatorGUI_v2_0.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0_beta/MieSimulatorGUI_v2_0.AppImage)
 
 ### Getting Started 
 * [Windows](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Windows)
