@@ -69,7 +69,7 @@ The code evaluates the scattering regime based on the volume fraction and geomet
 
 ### High Concentration Regime ($f_v > 0.1$)
 
-Near-field interactions and coherent scattering effects dominate (Tien and Drolen, 1987). In concentrated suspensions reaching $f_v$ values of $0.2$ to $0.3$, dependent effects are the defining characteristic (Yalcin et al., 2022).
+Near-field interactions and coherent scattering effects dominate regardless of the size parameter (Tien and Drolen, 1987). In concentrated suspensions reaching $f_v$ values of $0.2$ to $0.3$, dependent effects are the defining characteristic (Yalcin et al., 2022).
 
 ### Transitional Regime ($0.006 < f_v \leq 0.1$)
 
@@ -86,7 +86,7 @@ Dependent effects may occur based on the ratio of interparticle distance and wav
 
 ### Low Concentration Regime ($f_v \leq 0.006$)
 
-Interactions between particles are generally negligible (Tien and Drolen, 1987). However, if the Size Parameter $\chi > 0.388$, the tool still verifies the Clearance-to-Wavelength ratio to ensure far-field interference is not present (Galy et al., 2020).
+Interactions between particles are generally negligible (Tien and Drolen, 1987). However, if the Size Parameter $\chi > 0.388$, the tool still verifies the Clearance-to-Wavelength ratio to ensure far-field interference is not present.
 
 ## User Alerts
 
