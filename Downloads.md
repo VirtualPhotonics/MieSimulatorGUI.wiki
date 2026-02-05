@@ -1,19 +1,19 @@
-## Version 2.0-beta
+## Version 2.0
 
 ### Downloads
 
-* ### Installers 
+* #### Installers 
 
-  * **Windows Installer:** [MieSimulatorGUI_v2_0.exe](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0_beta/MieSimulatorGUI_v2_0.exe)  
+  * **Windows Installer:** [MieSimulatorGUI_v2_0.exe](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0/MieSimulatorGUI_v2_0.exe)  
 
-  * **MacOS Installer:** [MieSimulatorGUI_v2_0.app.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0_beta/MieSimulatorGUI_v2_0.app.zip)  
+  * **MacOS Installer:** [MieSimulatorGUI_v2_0.app.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0/MieSimulatorGUI_v2_0.app.zip)  
 
-* ### Stand-alone Packages
-  * **Windows Compressed Application Package:** [MieSimulatorGUI_v2_0.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0_beta/MieSimulatorGUI_v2_0.zip)
+* #### Stand-alone Packages
+  * **Windows Compressed Application Package:** [MieSimulatorGUI_v2_0.zip](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0/MieSimulatorGUI_v2_0.zip)
 
-  * **MacOS Disk Image:** [MieSimulatorGUI_v2_0.dmg](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0_beta/MieSimulatorGUI_v2_0.dmg)
+  * **MacOS Disk Image:** [MieSimulatorGUI_v2_0.dmg](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0/MieSimulatorGUI_v2_0.dmg)
 
-  * **Linux AppImage:** [MieSimulatorGUI_v2_0.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0_beta/MieSimulatorGUI_v2_0.AppImage)
+  * **Linux AppImage:** [MieSimulatorGUI_v2_0.AppImage](https://github.com/VirtualPhotonics/MieSimulatorGUI/releases/download/Version_2.0/MieSimulatorGUI_v2_0.AppImage)
 
 ### Getting Started 
 * [Windows](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Getting-Started-in-Windows)
@@ -30,13 +30,13 @@
 
 * **Expanded Data Support:** We have updated the "Custom" selection to include a new column for reading medium refractive indices for different scatterers. Two new sample files, CustomSample3.txt and CustomSample4.txt, have been included to demonstrate this feature.
 
-* **Dependent Scattering Check:** A new validation layer has been added to check for dependent scattering. If the input parameters deviate from the independent scattering approximation, the application will now provide a warning message to ensure physical accuracy.
+* **Dependent Scattering Check:** A new validation layer has been added to check for dependent scattering. If the input parameters deviate from the independent scattering approximation, the application will now provide a detailed warning message to ensure physical accuracy.
 
 * **Flexible Visualization:** Replaced radio buttons with checkboxes for phase functions. Users can now overlay and compare Average, Parallel, and Perpendicular plots simultaneously.
 
 * **Increased the Upper Limit of Number of Sphere Sizes:** Doubled the upper limit for the number of sphere sizes from 101 to 201.
 
-* **Dynamic UI Scaling:** The application now automatically detects your screen resolution and scales the window size proportionally. This ensures a consistent experience whether you are on a 1080p monitor or a high-density 4K display.
+* **Dynamic UI Scaling:** The application now automatically detects your screen resolution and scales the window size proportionally.
 
 * **Dark Mode Optimization:** Colors have been adjusted to ensure legibility and contrast when using dark system themes.
 
@@ -55,3 +55,5 @@
 * **Coefficient Notation:** The power law coefficient was changed from 'a' to 'A' to align with common literature.
 
 * **Refined Distributions:** Optimized Log-Normal and Gaussian calculations to ensure smooth computation of radii and accurate number density allocations.
+
+* **Volume Fraction Limit:** Changed the upper limit of the volume fraction from 1 to $\frac{\pi}{3\sqrt{2}}$ (~0.74). This ensures the volume fraction does not exceed the maximum packing factor for monodisperse spheres (hexagonal close-packed cubic).
