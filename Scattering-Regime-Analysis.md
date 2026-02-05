@@ -43,7 +43,7 @@ $$r_{eff} = \sqrt[3]{\frac{3 \cdot V_{avg}}{4\pi}}$$
 
  ### 4.  Size Parameter ($\chi$)
 
-   Size Parameter ($\chi$) is then calculated using this effective radius and the wavelength ($\lambda_{med}$).
+   Size Parameter ($\chi$) is then calculated using this effective radius and the wavelength ($\lambda_{med} = \lambda /n_{med} $). If a wavelength range is provided, use the longest wavelength.
 
 $$\chi = \frac{2\pi \cdot r_{eff}}{\lambda_{med}}$$
 
