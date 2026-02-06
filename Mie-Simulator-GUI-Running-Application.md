@@ -24,7 +24,7 @@ These parameters define the size and density of the particles in the simulation 
 * **Sphere Concentration (Conc):** Enter the number of spheres per cubic millimeter ($\text{spheres/mm}^3$).
 * **Volume Fraction (Vol Frac):** Represents the ratio of the volume occupied by particles to the total solution volume. for polydisperse systems, this is the sum of the volumes of all individual spheres per unit volume. The upper limit of the volume fraction is $\frac{\pi}{3\sqrt{2}}$ (~0.74). This ensures the volume fraction does not exceed the maximum packing factor for monodisperse spheres (hexagonal close-packed cubic).
 
-**Note on Accuracy:** MieSimulatorGUI uses the Independent Scattering Approximation. This framework assumes particles are far enough apart to ignore coherent interactions. Accuracy decreases in concentrated regimes. Starting with v2.0, the tool will trigger a warning if a user inputs exceed the physical limits of this approximation.
+**Note on Accuracy:** MieSimulatorGUI uses the Independent Scattering Approximation. This framework assumes particles are far enough apart to ignore coherent interactions. Accuracy decreases in concentrated regimes. Starting with v2.0, the tool will trigger a warning if a user inputs exceed the physical limits of this approximation (See [Scattering Regime Analysis](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Scattering-Regime-Analysis)).
 
 ### Refractive Index
 
