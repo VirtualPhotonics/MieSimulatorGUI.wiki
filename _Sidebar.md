@@ -15,4 +15,4 @@
 * [Coding Conventions](/VirtualPhotonics/MieSimulatorGUI/wiki/Coding-Conventions)
 ### Discussions
 * [MieSimulatorGUI Discussion](/VirtualPhotonics/MieSimulatorGUI/discussions)
-* [General Discussion](/VirtualPhotonics/discussions)
+* [General Discussion](https://github.com/orgs/VirtualPhotonics/discussions)
