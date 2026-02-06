@@ -112,4 +112,21 @@ The Reduced Scattering Panel displays $\mu_s'$, a parameter of high importance i
 
 The reference wavelength ($\lambda_0$) can be selected from the following values: 500 nm, 600 nm, 700 nm, 800 nm, 900 nm, and 1000 nm. The Best Fit button allows users to determine the optimal parameters.
 
-Last edited: Feb 5, 2026
+## References
+
+Bohren, C. F., & Huffman, D. R. (1983). Absorption and Scattering of Light by Small Particles. John Wiley; Sons, Inc.
+
+Hulst, H. C. van de. (1957). Light scattering by small particles (p. 470). John Wiley; Sons Inc.
+
+Jacques, S. L. (2013). Optical properties of biological tissues: a review. Phys. Med. Biol., 58(14), 5007–5008. https://doi.org/10.1088/0031-9155/58/14/5007
+
+Mie, G. (1908). Beiträge zur Optik trüber Medien, speziell kolloidaler Metallösungen. Annalen Der Physik, 330(3), 377–445. https://doi.org/10.1002/andp.19083300302
+
+Schmitt, J. M., & Kumar, G. (1998). Optical scattering properties of soft tissue: a discrete particle model. Applied Optics, 37(13), 2788–2797. https://doi.org/10.1364/AO.37.002788
+
+Wiscombe, Warren J. (1979). Mie Scattering Calculations : Advances in Technique and Fast, Vector-Speed Computer Codes (NCAR TECHNICAL NOTE; pp. 1–98). National Center for Atmospheric Research. https://opensky.ucar.edu/islandora/object/technotes:232
+
+Wiscombe, W. J. (1980). Improved mie scattering algorithms. Appl. Opt., 19(9), 1505–1509. https://doi.org/10.1364/AO.19.001505
+
+
+Last edited: Feb 6, 2026
