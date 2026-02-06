@@ -1,36 +1,56 @@
-This document describes the inputs, outputs, and execution of the Mie Simulator GUI tool. It features one input panel (input selection panel) and five output panels (*µ*<sub>s</sub> (scattering), *µ*<sub>s</sub>' (reduced scattering), number density, phase function and scattering anisotropy panels) as shown below. 
+This document describes the inputs, outputs, and execution of the Mie Simulator GUI. As illustrated below, the interface consists of a single input selection panel and five distinct output panels: number density, scattering (*µ*<sub>s</sub>), phase function, reduced scattering (*µ*<sub>s</sub>') and anisotropy (Scattering Asymmetry). 
 
 ![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application-Panels.png)
 
 ## 1. Input Selection Panel
-This panel lets users choose between a monodisperse distribution (uniform spherical particles) or a polydisperse distribution (spherical particles of varying sizes). Monodisperse distributions are used for analyzing spheres with similar attributes, like size and refractive index. In contrast, polydisperse distributions allow for simulations with diverse sphere attributes.
+This panel allows users to define the physical properties of particles and the medium for Mie simulations. It supports both **Monodisperse** (uniform) and **Polydisperse** (variable) particle distributions across single wavelengths or spectral ranges.
 
-### Parameters for Mono-Disperse Selection:
+### Distribution Selection
 
-* **Diameter:** The current version supports spheres with diameters ranging from 0.1nm to 300μm. The diameter (2 x Radius) must be entered in micrometers (μm). 
+Users must first select the type of particle distribution:
 
-* **Concentration:** Enter the concentration as the number of spheres per cubic millimeter. The tool will display an error if the total volume of all spheres exceeds one cubic millimeter.
+* Monodisperse: All spheres share the same diameter and refractive index.
+* Polydisperse: Spheres vary in size and/or attributes. This mode supports three models:
+  1.  **Log-normal:** Defined by mean diameter and standard deviation for skew-normal distribution (It is common distribution in particle systems).
+  2.  **Gaussian:** Defined by mean diameter and standard deviation for symmetric, "bell-curve" distributions.
+  3.  **Custom:** Allows for user-defined distributions via an external file. This is the only mode that supports varying refractive indices for different spheres within the same simulation.
 
-* **Volume Fraction:** This represents the ratio of the total sphere volume to the cubic volume. It's calculated by multiplying the sphere's concentration by its individual volume. An error message will appear if the volume fraction exceeds 1.
+### Physical Dimensions and Concentration
 
-* **Adjusting Concentration/Volume Fraction After a Simulation:**  After running a simulation, a user can use the ±5 Margin slider to make minor adjustments to either the concentration or volume fraction to visualize how the results change.
+These parameters define the size and density of the particles in the simulation volume.
 
-* **Refractive index:** Users can specify the refractive index for both the sphere and the medium. The tool then calculates the relative refractive index. The sphere's refractive index can be either a real or a complex number. A complex refractive index indicates that the sphere absorbs light, with the negative imaginary component representing the absorption coefficient. The simulations use the sign convention defined by Van de Hulst (1957).
- 
-<div align="center">m<sub>sphere</sub> = m<sub>real</sub> – j m<sub>imag</div>
+* **Diameter ($d$):**
+  * **Range:** $0.1\text{ nm}$ to $300\text{ µm}$. Inputs must be entered in micrometers (µm).
+* **Sphere Concentration (Conc):** Enter the number of spheres per cubic millimeter ($\text{spheres/mm}^3$).
+* **Volume Fraction (Vol Frac):** Represents the ratio of the volume occupied by particles to the total solution volume. for polydisperse systems, this is the sum of the volumes of all individual spheres per unit volume. The upper limit of the volume fraction is $\frac{\pi}{3\sqrt{2}}$ (~0.74). This ensures the volume fraction does not exceed the maximum packing factor for monodisperse spheres (hexagonal close-packed cubic).
 
-* **Wavelength:** Specify the wavelength in vacuum/air (λ<sub>vacuum</sub>) and the medium refractive index (n<sub>med</sub>). The tool converts these values. A user can define a range by setting the start and end wavelengths and a step size. To specify a single wavelength, set the "Start" and "End" values to be the same. This tool supports wavelengths from 50nm to 3000nm (3µm).
+**Note on Accuracy:** MieSimulatorGUI uses the Independent Scattering Approximation. This framework assumes particles are far enough apart to ignore coherent interactions. Accuracy decreases in concentrated regimes. Starting with v2.0, the tool will trigger a warning if your inputs exceed the physical limits of this approximation.
 
-* **Plot Scale Y-Axis:** "Log10" selection will change the scale of the y-axis to log10. 
+### Refractive Index
 
-### Parameters for Polydisperse Selection:
-Polydisperse distribution selection offers three distributions; “**Log Normal**”, “**Gaussian**” and “**Custom**”. 
+The tool uses the relative refractive index computed from the sphere and its surrounding medium. 
 
-Users can set the mean diameter, standard deviation, and number of spheres for the **Log-Normal** and **Gaussian** distributions. Clicking "Show Distribution" will display the number density distribution, which represents the number of spheres in a 1mm<sup>3</sup> volume. For these distributions, all spheres must have the same refractive index. This **Custom** option allows users to specify different refractive indexes for different spheres. Starting with Version 2.0, users can also specify the refractive index of the medium, which will override the value displayed in the GUI. For details and sample formats for the custom input file, please refer to the documentation [here](https://github.com/VirtualPhotonics/MieSimulatorGUI/wiki/Mie-Simulator-GUI-Sample-Infiles). 
+* **Medium Refractive Index (n<sub>med</sub>):** The refractive index of the surrounding medium.
+* **Sphere Refractive Index (m<sub>sphere</sub>):** The refractive index of the sphere can be a real or complex number. A non-zero m<sub>imag</sub> indicates the sphere absorbs light. Following the Van de Hulst (1957) sign convention, m<sub>sphere</sub> is given by.
+   <div align="center">m<sub>sphere</sub> = m<sub>real</sub> – j m<sub>imag</div>
+* **Custom Inputs:** In Custom polydisperse mode, you can assign unique refractive indices to different spheres using the formats found in the `CustomDataSamples` folder.
 
+### Wavelength Selection
+Define the spectral range for the simulation. The tool supports the primary biomedical and atmospheric windows.
+ * **Range:** $50\text{ nm}$ to $3000\text{ nm}$ ($3\text{ µm}$).
+ * **Single Wavelength:** Set the `Start` and `End` values to the same number.
+ * **Spectral Sweep:** Define a `Start`, `End`, and `Step` size to see how scattering properties evolve across a spectrum.
 
-### Run Simulation, Display Data, Save Data, and Close Buttons:
-Click the "**Run Simulation**" button to compute the results. Use the "**Display Data**" button to show the results in a text window. The "**Save Data**" button allows users to save selected results. The "**Close**" button will close the application.. 
+### Advanced Controls and Visualization
+* **±5 Margin Slider:** After a simulation, use this to make minor adjustments to concentration or volume fraction to observe real-time changes in results without re-entering data.
+* **Plot Scale Y-Axis:** Switch to `Log10` scale to better visualize high-dynamic-range data on the vertical axis..
+* **Show Distribution:** (Polydisperse only) Displays the number density distribution ($1\text{ mm}^3$ volume) based on your mean and standard deviation inputs.
+
+### Action Buttons:
+* **Run Simulation:** Computes the Mie scattering results based on current inputs.
+* **Display Data:** Opens a text window showing the raw numerical results.
+* **Save Data:** Exports selected simulation results to a text file.
+* **Close:** Exits the application.
 
 ## 2. Number Density Panel
 
