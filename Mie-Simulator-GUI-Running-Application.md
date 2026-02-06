@@ -24,7 +24,7 @@ These parameters define the size and density of the particles in the simulation 
 * **Sphere Concentration (Conc):** Enter the number of spheres per cubic millimeter ($\text{spheres/mm}^3$).
 * **Volume Fraction (Vol Frac):** Represents the ratio of the volume occupied by particles to the total solution volume. for polydisperse systems, this is the sum of the volumes of all individual spheres per unit volume. The upper limit of the volume fraction is $\frac{\pi}{3\sqrt{2}}$ (~0.74). This ensures the volume fraction does not exceed the maximum packing factor for monodisperse spheres (hexagonal close-packed cubic).
 
-**Note on Accuracy:** MieSimulatorGUI uses the Independent Scattering Approximation. This framework assumes particles are far enough apart to ignore coherent interactions. Accuracy decreases in concentrated regimes. Starting with v2.0, the tool will trigger a warning if your inputs exceed the physical limits of this approximation.
+**Note on Accuracy:** MieSimulatorGUI uses the Independent Scattering Approximation. This framework assumes particles are far enough apart to ignore coherent interactions. Accuracy decreases in concentrated regimes. Starting with v2.0, the tool will trigger a warning if a user inputs exceed the physical limits of this approximation.
 
 ### Refractive Index
 
@@ -33,7 +33,7 @@ The tool uses the relative refractive index computed from the sphere and its sur
 * **Medium Refractive Index (n<sub>med</sub>):** The refractive index of the surrounding medium.
 * **Sphere Refractive Index (m<sub>sphere</sub>):** The refractive index of the sphere can be a real or complex number. A non-zero m<sub>imag</sub> indicates the sphere absorbs light. Following the Van de Hulst (1957) sign convention, m<sub>sphere</sub> is given by:
    <div align="center">m<sub>sphere</sub> = m<sub>real</sub> – j m<sub>imag</div>
-* **Custom Inputs:** In Custom polydisperse mode, you can assign unique refractive indices to different spheres using the formats found in the `CustomDataSamples` folder.
+* **Custom Inputs:** In Custom polydisperse mode, users can assign unique refractive indices to different spheres using the formats found in the `CustomDataSamples` folder.
 
 ### Wavelength Selection
 Define the spectral range for the simulation. The tool supports the primary biomedical and atmospheric windows.
@@ -80,8 +80,8 @@ By multiplying these efficiency factors by the particle's geometric cross-sectio
 
 The phase function describes the angular distribution of scattered light. The phase function and complex amplitude scattering matrix elements ($S_1$ and $S_2$) are derived to describe the transformation from the incident electromagnetic field to the far-field scattered field.
 
-* **Visualization Options:** You can view the phase function data using both polar and linear plots, and visualize the $S_1/S_2$ matrix elements on either a log or linear scale.
-* **Resolution Adjustment:** You can refine the detail of your plots by changing the `dtheta(dθ)` selection. Smaller values will provide higher angular resolution.
+* **Visualization Options:** Users can view the phase function data using both polar and linear plots, and visualize the $S_1/S_2$ matrix elements on either a log or linear scale.
+* **Resolution Adjustment:** Users can refine the detail of their plots by changing the `dtheta(dθ)` selection. Smaller values will provide higher angular resolution.
 * **Wavelength Control:** Use the "Wavelength Slider" to observe how the behavior of phase function or $S_1/S_2$ matrix elements at specific wavelengths.
 
 ## 5.  Anisotropy (Scattering Asymmetry) Panel
@@ -101,7 +101,7 @@ The Reduced Scattering Panel displays $\mu_s'$, a parameter of high importance i
 
 * **Definition:** It is computed as the product of the scattering coefficient and the complement of the anisotropy factor: <div align="center">  <var>&mu;</var><sub>s</sub>' = <var>&mu;</var><sub>s</sub>(1 &ndash; <var>g</var>)</div>
 
-* ***µ*<sub>s</sub>' Power Law Fitting:** This tab allows you to compute fitting parameters for the wavelength dependence of $\mu_s'$. This follows the methodology described by [Steve L. Jacques (2013)](https://iopscience.iop.org/article/10.1088/0031-9155/58/11/R37), providing a simplified functional form that is often used to non-invasively quantify tissue properties or other turbid materials.
+* ***µ*<sub>s</sub>' Power Law Fitting:** This tab allows users to compute fitting parameters for the wavelength dependence of $\mu_s'$. This follows the methodology described by [Steve L. Jacques (2013)](https://iopscience.iop.org/article/10.1088/0031-9155/58/11/R37), providing a simplified functional form that is often used to non-invasively quantify tissue properties or other turbid materials.
   * **Simple Power Law:** The simple power law is the most common empirical model used to describe the wavelength dependence of scattering. 
 
   <div align="center">$$\mu_s'(\lambda) = A \left( \frac{\lambda}{\lambda_0} \right)^{-b}$$</div>
@@ -110,6 +110,6 @@ The Reduced Scattering Panel displays $\mu_s'$, a parameter of high importance i
 
   <div align="center">$$\mu_s'(\lambda) = A \left[ f_{\text{Ray}} \left( \frac{\lambda}{\lambda_0} \right)^{-4} + (1 - f_{\text{Ray}}) \left( \frac{\lambda}{\lambda_0} \right)^{-b_{\text{Mie}}} \right]$$</div>
 
-The reference wavelength ($\lambda_0$) can be selected from the following values: 500 nm, 600 nm, 700 nm, 800 nm, 900 nm, and 1000 nm.
+The reference wavelength ($\lambda_0$) can be selected from the following values: 500 nm, 600 nm, 700 nm, 800 nm, 900 nm, and 1000 nm. The Best Fit button allows users to determine the optimal parameters.
 
 Last edited: Feb 5, 2026
