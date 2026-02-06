@@ -102,11 +102,11 @@ The Reduced Scattering Panel displays $\mu_s'$, a parameter of high importance i
 * **Definition:** It is computed as the product of the scattering coefficient and the complement of the anisotropy factor: <div align="center">  <var>&mu;</var><sub>s</sub>' = <var>&mu;</var><sub>s</sub>(1 &ndash; <var>g</var>)</div>
 
 * ***µ*<sub>s</sub>' Power Law Fitting:** This tab allows you to compute fitting parameters for the wavelength dependence of $\mu_s'$. This follows the methodology described by [Steve L. Jacques (2013)](https://iopscience.iop.org/article/10.1088/0031-9155/58/11/R37), providing a simplified functional form that is often used to non-invasively quantify tissue properties or other turbid materials.
-  * Simple Power Law: The simple power law is the most common empirical model used to describe the wavelength dependence of scattering. 
+  * **Simple Power Law:** The simple power law is the most common empirical model used to describe the wavelength dependence of scattering. 
 
   <div align="center">$$\mu_s'(\lambda) = A \left( \frac{\lambda}{\lambda_0} \right)^{-b}$$</div>
 
-  * Complex Power Law: The complex power law model splits the scattering into two distinct physical contributions.
+  * **Complex Power Law:** The complex power law model splits the scattering into two distinct physical contributions.
 
   <div align="center">$$\mu_s'(\lambda) = A \left[ f_{\text{Ray}} \left( \frac{\lambda}{\lambda_0} \right)^{-4} + (1 - f_{\text{Ray}}) \left( \frac{\lambda}{\lambda_0} \right)^{-b_{\text{Mie}}} \right]$$</div>
 
