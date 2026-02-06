@@ -96,10 +96,10 @@ Whenever input parameters deviate from the criteria for independent scattering, 
 
 ## References
 
-Tien, C. L., & Drolen, B. L. (1987). Thermal radiation in particulate media with dependent and independent scattering. Annual Review of Numerical Fluid Mechanics and Heat Transfer, 1, 1–32. [https://doi.org/10.1615/AnnualRevHeatTransfer.v1.30](https://doi.org/10.1615/AnnualRevHeatTransfer.v1.30)
-
 Galy, T., Huang, D., & Pilon, L. (2020). Revisiting independent versus dependent scattering regimes in suspensions or aggregates of spherical particles. Journal of Quantitative Spectroscopy and Radiative Transfer, 246, 106924. https://doi.org/10.1016/j.jqsrt.2020.106924
+
+Tien, C. L., & Drolen, B. L. (1987). Thermal radiation in particulate media with dependent and independent scattering. Annual Review of Numerical Fluid Mechanics and Heat Transfer, 1, 1–32. [https://doi.org/10.1615/AnnualRevHeatTransfer.v1.30](https://doi.org/10.1615/AnnualRevHeatTransfer.v1.30)
 
 Yalcin, R. A., Lee, T., Kashanchi, G. N., Markkanen, J., Martinez, R., Tolbert, S. H., & Pilon, L. (2022). Dependent scattering in thick and concentrated colloidal suspensions. ACS Photonics, 9(10), 3318–3332. https://doi.org/10.1021/acsphotonics.2c00664
 
-Last edited: Feb 5, 2026
+Last edited: Feb 6, 2026
