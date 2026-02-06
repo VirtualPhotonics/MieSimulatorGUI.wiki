@@ -90,8 +90,9 @@ Interactions between particles are generally negligible (Tien and Drolen, 1987).
 
 ## User Alerts
 
-Whenever input parameters deviate from the criteria for independent scattering, MieSimulatorGUI displays a warning message.
+Whenever input parameters deviate from the criteria for independent scattering, MieSimulatorGUI displays a warning message similar to the one shown below:
 
+![Mie-Application](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Scattering-Regime-Analysis.png)
 
 ## References
 
