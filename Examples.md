@@ -57,8 +57,22 @@ _Number of Angles: 360 (dtheta = π/360 = 0.5˚)_
 
 ![Mie-Example2](/VirtualPhotonics/MieSimulatorGUI/wiki/images/Mie-Simulator-GUI-Running-Application3-OPs.png)
 
-
-
 While the selected volume fractions may exceed independent scattering limits established in the literature ([Tien1987](https://doi.org/10.1615/AnnualRevHeatTransfer.v1.30), [Galy2020](https://doi.org/10.1016/j.jqsrt.2020.106924), [Yalcin2022](https://doi.org/10.1021/acsphotonics.2c00664)), the results show strong agreement with established bulk scattering properties ([Aernouts2013](https://doi.org/10.1364/OE.21.032450), [vanStaveren1991](https://opg.optica.org/ao/fulltext.cfm?uri=ao-30-31-4507)). The slight differences may be attributed to dependent scattering, as well as discrepancies between the actual Intralipid particle distribution and our assumed `Log Normal` distribution.
+
+## References
+Aernouts, B., Zamora-Rojas, E., Beers, R. V., Watté, R., Wang, L., Tsuta, M., Lammertyn, J., & Saeys, W. (2013). Supercontinuum laser based optical characterization of intralipid® phantoms in the 500-2250 nm range. Opt. Express, 21(26), 32450–32467. https://doi.org/10.1364/OE.21.032450
+
+Di Ninni, P., Martelli, F., & Zaccanti, G. (2011). Intralipid: towards a diffusive reference standard for optical tissue phantoms. Physics in Medicine & Biology, 56(2), N21–N28. https://doi.org/10.1088/0031-9155/56/2/N01
+
+
+Galy, T., Huang, D., & Pilon, L. (2020). Revisiting independent versus dependent scattering regimes in suspensions or aggregates of spherical particles. Journal of Quantitative Spectroscopy and Radiative Transfer, 246, 106924. https://doi.org/10.1016/j.jqsrt.2020.106924
+
+Raju, M., & Unni, S. N. (2017). Concentration-dependent correlated scattering properties of intralipid 20% dilutions. Appl. Opt., 56(4), 1157–1166. https://doi.org/10.1364/AO.56.001157
+
+Staveren, H. J. van, Moes, C. J. M., Marie, J. van, Prahl, S. A., & Gemert, M. J. C. van. (1991). Light scattering in lntralipid-10% in the wavelength range of 400–1100 nm. Applied Optics, 30(31), 4507–4514. https://doi.org/10.1364/ao.30.004507
+
+Tien, C. L., & Drolen, B. L. (1987). Thermal radiation in particulate media with dependent and independent scattering. Annual Review of Numerical Fluid Mechanics and Heat Transfer, 1, 1–32. https://doi.org/10.1615/AnnualRevHeatTransfer.v1.30
+
+Yalcin, R. A., Lee, T., Kashanchi, G. N., Markkanen, J., Martinez, R., Tolbert, S. H., & Pilon, L. (2022). Dependent scattering in thick and concentrated colloidal suspensions. ACS Photonics, 9(10), 3318–3332. https://doi.org/10.1021/acsphotonics.2c00664
 
 Last edited: Feb 6, 2026
