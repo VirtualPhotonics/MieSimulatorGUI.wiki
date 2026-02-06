@@ -59,6 +59,6 @@ _Number of Angles: 360 (dtheta = π/360 = 0.5˚)_
 
 
 
-While the selected volume fractions may exceed independent scattering limits established in the literature ([Tien1987](https://doi.org/10.1615/AnnualRevHeatTransfer.v1.30), [Galy2020](https://doi.org/10.1016/j.jqsrt.2020.106924), [Yalcin2022](https://doi.org/10.1021/acsphotonics.2c00664)), the results show strong agreement with established bulk scattering properties ([Aernouts2013](https://doi.org/10.1364/OE.21.032450), [vanStaveren1991](https://opg.optica.org/ao/fulltext.cfm?uri=ao-30-31-4507)).
+While the selected volume fractions may exceed independent scattering limits established in the literature ([Tien1987](https://doi.org/10.1615/AnnualRevHeatTransfer.v1.30), [Galy2020](https://doi.org/10.1016/j.jqsrt.2020.106924), [Yalcin2022](https://doi.org/10.1021/acsphotonics.2c00664)), the results show strong agreement with established bulk scattering properties ([Aernouts2013](https://doi.org/10.1364/OE.21.032450), [vanStaveren1991](https://opg.optica.org/ao/fulltext.cfm?uri=ao-30-31-4507)). The slight differences may be attributed to dependent scattering, as well as discrepancies between the actual Intralipid particle distribution and our assumed `Log Normal` distribution.
 
-Last edited: Feb 5, 2026
+Last edited: Feb 6, 2026
