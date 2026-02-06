@@ -31,7 +31,7 @@ These parameters define the size and density of the particles in the simulation 
 The tool uses the relative refractive index computed from the sphere and its surrounding medium. 
 
 * **Medium Refractive Index (n<sub>med</sub>):** The refractive index of the surrounding medium.
-* **Sphere Refractive Index (m<sub>sphere</sub>):** The refractive index of the sphere can be a real or complex number. A non-zero m<sub>imag</sub> indicates the sphere absorbs light. Following the Van de Hulst (1957) sign convention, m<sub>sphere</sub> is given by.
+* **Sphere Refractive Index (m<sub>sphere</sub>):** The refractive index of the sphere can be a real or complex number. A non-zero m<sub>imag</sub> indicates the sphere absorbs light. Following the Van de Hulst (1957) sign convention, m<sub>sphere</sub> is given by:
    <div align="center">m<sub>sphere</sub> = m<sub>real</sub> – j m<sub>imag</div>
 * **Custom Inputs:** In Custom polydisperse mode, you can assign unique refractive indices to different spheres using the formats found in the `CustomDataSamples` folder.
 
@@ -54,25 +54,62 @@ Define the spectral range for the simulation. The tool supports the primary biom
 
 ## 2. Number Density Panel
 
-This panel graphically presents the number density of spheres *N*<sub>s</sub> [#/mm<sup>3</sup>] used in the simulation. To properly visualize the "Log-normal" distribution, select the "Log" radio button for the x-axis below the plot. The subsequent tab displays the 'Size Parameter' defined as 2π*R* *n*<sub>med</sub> / *λ*<sub>vacuum</sub> , where *R* [µm] denotes the particle radius, *n*<sub>med</sub>  the medium's refractive index, and *λ*<sub>vacuum</sub> [µm] is the wavelength in vacuum.     
+This panel characterizes the physical distribution and scaling of the spheres used in the Mie simulation.
+* **Number Density ($N_s$):** Graphically presents the concentration of spheres in units of [ # / mm<sup>3</sup> ].
+* **Size Parameter ($x$):** Located in the subsequent tab, this dimensionless value relates the particle size to the wavelength of light. It is defined as: <i>x</i> = (2π <i>R n</i><sub>med</sub>) / λ<sub>vacuum</sub>.
+where R is particle radius, n</i><sub>med</sub> is refractive index of the surrounding medium and λ<sub>vacuum</sub> is wavelength in vacuum [&micro;m].
 
-## 3. *µ*<sub>s</sub> Panel
+**TIP:** When using a `Log-normal` distribution, select the `Log` radio button for the x-axis (located below the plot) to properly visualize the distribution spread.  
 
-The Mie calculations provide three important efficiency factors: the scattering efficiency (*Q*<sub>sca</sub>), the extinction efficiency (*Q*<sub>ext</sub>), and the back-scattering efficiency (*Q*<sub>back</sub>) ([Mie Scattering Efficiencies](https://miepython.readthedocs.io/en/latest/02_efficiencies.html)). These dimensionless quantities combined with the particle's cross section area (π*R*<sup>2</sup>) yield the corresponding scattering cross section *C*<sub>sca</sub> [/mm<sup>2</sup>], extinction cross section *C*<sub>ext</sub> [/mm<sup>2</sup>] and back-scattering cross section *C*<sub>back</sub> [/mm<sup>2</sup>] [Van de Hulst 1957, Bohren and Huffman 1983]. The calculated cross sections are displayed across three separate tabs. 
-For mono-disperse distribution, the scattering coefficient (*µ*<sub>s</sub>)  is simply the product of the scattering cross-section *C*<sub>sca</sub> and the number density *N*<sub>s</sub>.  For poly-disperse distributions the scattering coefficient is calculated using the [discrete particle model](https://www.osapublishing.org/ao/abstract.cfm?uri=ao-37-13-2788) (Schmitt, App. Opt., 37(13), 1998) detailed in Schmitt and Kumar.
+## 3. Scattering Coefficient (*µ*<sub>s</sub>) Panel
 
+Mie theory produces three [dimensionless efficiency factors](https://miepython.readthedocs.io/en/latest/02_efficiencies.html): **Scattering Efficiency** ($Q_{sca}$), **Extinction Efficiency** ($Q_{ext}$), and **Backscattering Efficiency** ($Q_{back}$)
+
+### **Cross-Section Calculations**
+
+By multiplying these efficiency factors by the particle's geometric cross-sectional area ($\pi R^2$), the tool calculates the following cross-sections in units of $[ \text{mm}^2 ]$:
+* **Scattering Cross-Section:** $C_{sca} = Q_{sca} \cdot \pi R^2$ 
+* **Extinction Cross-Section:** $C_{ext} = Q_{ext} \cdot \pi R^2$
+* **Backscattering Cross-Section:** $C_{back} = Q_{back} \cdot \pi R^2$
+
+### Determining the Scattering Coefficient (*µ*<sub>s</sub>)
+* **Monodisperse Distributions:** The scattering coefficient is calculated simply as the product of the scattering cross-section and the number density: $\mu_s = C_{sca} \times N_s$.
+* **Polydisperse Distributions:** For distributions with varying particle sizes, the software employs a discrete particle model (as detailed by [Schmitt and Kumar, 1998](https://www.osapublishing.org/ao/abstract.cfm?uri=ao-37-13-2788)), performing a discrete summation of cross-sections across individual particle size bins.
 
 ## 4. Phase Function Panel
 
-The phase function represents the angular distribution of scattered light.  The calculated results for the phase function are displayed in this panel using polar and linear plots. These plots are derived from the complex amplitude scattering matrix elements, *S*<sub>1</sub>, and  *S*<sub>2</sub> , which describe the transformation of incident electromagnetic field to far-field scattered field `[@VandeHulst1957; @Bohren1983]`. The wavelength slider enables the user to visualize the phase function or *S*<sub>1</sub> and *S*<sub>2</sub> data at a specific wavelength. To find the phase function or S1/S2 data for a particular wavelength, use the "wavelength slider". Users can also adjust the resolution of both the phase function and S1/S2 data by changing the "dtheta(dθ)" selection.
+The phase function describes the angular distribution of scattered light. The phase function and complex amplitude scattering matrix elements ($S_1$ and $S_2$) are derived to describe the transformation from the incident electromagnetic field to the far-field scattered field.
+
+* **Visualization Options:** You can view the phase function data using both polar and linear plots, and visualize the $S_1/S_2$ matrix elements on either a log or linear scale.
+* **Resolution Adjustment:** You can refine the detail of your plots by changing the `dtheta(dθ)` selection. Smaller values will provide higher angular resolution.
+* **Wavelength Control:** Use the "Wavelength Slider" to observe how the behavior of phase function or $S_1/S_2$ matrix elements at specific wavelengths.
 
 ## 5.  Anisotropy (Scattering Asymmetry) Panel
 
-The anisotropy (scattering asymmetry) panel displays the directional properties of the scattering phase function. The first tab presents the average cosine of the phase function (*g*), which quantifies the average scattering angle which indicates the prevalence of forward (*g*>0) vs backward scattering (*g*<0). The second tab provides the integrated forward and backward scattering fractions, offering a detailed analysis of the angular scattering distribution.
+This panel analyzes the directional bias of the scattering.
 
-## 6. *µ*<sub>s</sub>' Panel (with *µ*<sub>s</sub>' Power Law Fitting Panel)
+**Anisotropy Factor ($g$):** The first tab displays the average cosine of the single scattering phase function.
+ * If $g > 0$, the scattering is predominantly forward-directed.
+ * If $g < 0$, the scattering is predominantly backward-directed.
+ * If $g = 0$, the scattering is isotropic (equal in all directions).
 
-This panel shows the reduced scattering coefficient (*µ*<sub>s</sub>'), calculated as the product of the scattering coefficient (*µ*<sub>s</sub>) and (1-*g*). *µ*<sub>s</sub>' is crucial in various fields, particularly in biomedical optics, because it allows for the non-invasive quantification of tissue properties. Users can use "µs' Power Law Fitting"  tab to compute the fitting parameters that provide a simplified functional form for the wavelength dependence of *µ*<sub>s</sub>' as described in Steve L. Jacques's review paper (Jacques, Phys. Med & Bio., 58(14), 2013).  
+**Integrated Fractions:** The second tab provides specific percentages for total forward and backward scattering, allowing for a deeper numerical analysis of the angular distribution.
 
+## 6. Reduced Scattering (*µ*<sub>s</sub>') Panel
 
-Last edited: August 25, 2025
+The Reduced Scattering Panel displays $\mu_s'$, a parameter of high importance in biomedical optics because it characterizes light transport in "thick" or turbid media where multiple scattering events occur.
+
+* **Definition:** It is computed as the product of the scattering coefficient and the complement of the anisotropy factor: <div align="center">  <var>&mu;</var><sub>s</sub>' = <var>&mu;</var><sub>s</sub>(1 &ndash; <var>g</var>)</div>
+
+* ***µ*<sub>s</sub>' Power Law Fitting:** This tab allows you to compute fitting parameters for the wavelength dependence of $\mu_s'$. This follows the methodology described by [Steve L. Jacques (2013)](https://iopscience.iop.org/article/10.1088/0031-9155/58/11/R37), providing a simplified functional form that is often used to non-invasively quantify tissue properties or other turbid materials.
+  * Simple Power Law: The simple power law is the most common empirical model used to describe the wavelength dependence of scattering. 
+
+  <div align="center">$$\mu_s'(\lambda) = A \left( \frac{\lambda}{\lambda_0} \right)^{-b}$$</div>
+
+  * Complex Power Law: The complex power law model splits the scattering into two distinct physical contributions.
+
+  <div align="center">$$\mu_s'(\lambda) = A \left[ f_{\text{Ray}} \left( \frac{\lambda}{\lambda_0} \right)^{-4} + (1 - f_{\text{Ray}}) \left( \frac{\lambda}{\lambda_0} \right)^{-b_{\text{Mie}}} \right]$$</div>
+
+The reference wavelength ($\lambda_0$) can be selected from the following values: 500 nm, 600 nm, 700 nm, 800 nm, 900 nm, and 1000 nm.
+
+Last edited: Feb 5, 2026
