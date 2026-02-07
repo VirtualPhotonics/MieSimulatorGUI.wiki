@@ -93,7 +93,7 @@ This panel analyzes the directional bias of the scattering.
  * If $g < 0$, the scattering is predominantly backward-directed.
  * If $g = 0$, the scattering is isotropic (equal in all directions).
 
-**Integrated Fractions:** The second tab provides specific percentages for total forward and backward scattering, allowing for a deeper numerical analysis of the angular distribution.
+**Integrated Fractions:** The second tab provides specific percentages for total forward (-90&deg; to 90&deg;) and backward (90&deg; to 270&deg;) scattering, allowing for a deeper numerical analysis of the angular distribution.
 
 ## 6. Reduced Scattering (*µ*<sub>s</sub>') Panel
 
