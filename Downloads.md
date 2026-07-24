@@ -25,6 +25,8 @@
 
 ### Stability & Bug Fixes
 
-* **Polar Plot Rendering:** Fixed a rendering bug where phase function plots failed to update correctly when changing the wavelength slider while the Log option was active.
+* **Bug Fix:** Resolved an issue that caused the program to crash when encountering exceptionally low volume fraction or number density.
+
+* **Polar Plot Rendering:** Resolved a bug where changing the wavelength slider with the Log option enabled caused the phase function plot to disappear.
 
 * **Test Suite Expansion:** Enhanced code reliability and maintenance by expanding unit tests across core modules (plotdata, mainwindowsupport).
